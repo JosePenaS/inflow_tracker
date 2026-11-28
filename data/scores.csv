@@ -1973,3 +1973,64 @@ sap layoffs 2026,70,company,SAP,Review SAP's 2026 layoff claims and their impact
 citrix layoffs,75,company,Citrix Systems,"Explain Citrix layoffs, cost-cutting motives and effects on operating margins and product delivery.",Corporate layoffs are a clear finance story.,gpt-5-mini,2026-11-27T22:55:40Z
 what happens when you go bankrupt in monopoly,30,not_a_fit,,Use Monopoly bankruptcy rules as a gateway to explain real-world bankruptcy basics.,Game rules mostly irrelevant; could be framed to explain real bankruptcy.,gpt-5-mini,2026-11-27T22:55:40Z
 instant pot bankrupt,75,company,Instant Brands,"Check Instant Brands' financial health, any bankruptcy filings and consequences for customers/investors.",Bankruptcy rumors about a consumer brand are finance-relevant.,gpt-5-mini,2026-11-27T22:55:40Z
+why is dylan stewart not playing today,10,not_a_fit,,,"Sports roster news, no company/financial angle.",gpt-5-mini,2026-11-28T21:56:37Z
+why is wake forest called the demon deacons,5,not_a_fit,,,Historical nickname origin — not a finance story.,gpt-5-mini,2026-11-28T21:56:37Z
+why is this the last sec championship,85,industry,SEC (college athletics),"Explain conference realignment, TV deals and why the SEC title game's economics changed.",Big-money TV/realignment story with clear financial implications.,gpt-5-mini,2026-11-28T21:56:37Z
+how does iu make the big ten championship,15,not_a_fit,Indiana University,,Sports qualification mechanics — not a finance topic.,gpt-5-mini,2026-11-28T21:56:37Z
+how does oregon make the big ten championship,15,not_a_fit,University of Oregon,,Sports qualification mechanics — not a finance topic.,gpt-5-mini,2026-11-28T21:56:37Z
+how does indiana make the big ten championship,15,not_a_fit,Indiana University,,Sports qualification mechanics — not a finance topic.,gpt-5-mini,2026-11-28T21:56:37Z
+how high does the richter scale go,10,not_a_fit,,,"Scientific scale question, no corporate/government finance angle.",gpt-5-mini,2026-11-28T21:56:37Z
+how many people does the rose bowl hold,25,industry,Rose Bowl Stadium,(Possible) Show stadium capacity and ticket revenue impact for big games.,"Venue capacity ties to gate revenue, but query is trivia-focused.",gpt-5-mini,2026-11-28T21:56:37Z
+how long does caffeine stay in your system,5,not_a_fit,,,Health/pharmacology topic unrelated to company/government finance.,gpt-5-mini,2026-11-28T21:56:37Z
+hood stock,85,company,Robinhood Markets (HOOD),"Break down Robinhood's revenue streams, user monetization and recent stock moves.",Clear company/stock interest suitable for revenue/cost breakdowns.,gpt-5-mini,2026-11-28T21:56:37Z
+oklo stock,65,company,Oklo,"Explain Oklo's business model, financing rounds and prospects for investors.",Private advanced reactor company — financial/funding story possible.,gpt-5-mini,2026-11-28T21:56:37Z
+mrna stock,90,company,Moderna (MRNA),"Show Moderna's revenue mix, R&D costs and how pipeline drives stock moves.",Clear public biotech finance story ideal for Sankey diagrams.,gpt-5-mini,2026-11-28T21:56:37Z
+taiwan semiconductor ai stock 2030,92,industry,TSMC (Taiwan Semiconductor),Map TSMC's revenue exposure to AI chips and scenarios to 2030.,Huge industry/market story with clear revenue/profit projections.,gpt-5-mini,2026-11-28T21:56:37Z
+visa stock,88,company,Visa,"Break down Visa's transaction volume, fee revenue and margin drivers.",Clear payments company finance story.,gpt-5-mini,2026-11-28T21:56:37Z
+why so many earthquakes today,10,not_a_fit,,,"Natural event curiosity; only financial angle is insurance, but query is generic.",gpt-5-mini,2026-11-28T21:56:37Z
+why is there so many earthquakes today,10,not_a_fit,,,Natural event curiosity; not a company/government finance query.,gpt-5-mini,2026-11-28T21:56:37Z
+why is there so many earthquakes right now,10,not_a_fit,,,Natural event curiosity; no clear money story.,gpt-5-mini,2026-11-28T21:56:37Z
+why so many earthquakes right now,10,not_a_fit,,,Natural event curiosity; no clear money story.,gpt-5-mini,2026-11-28T21:56:37Z
+why are there so many earthquakes today,10,not_a_fit,,,Natural event curiosity; no clear money story.,gpt-5-mini,2026-11-28T21:56:37Z
+why are there so many earthquakes right now,10,not_a_fit,,,Natural event curiosity; no clear money story.,gpt-5-mini,2026-11-28T21:56:37Z
+why are there so many earthquakes,10,not_a_fit,,,"Scientific explanation, not focused on finances.",gpt-5-mini,2026-11-28T21:56:37Z
+why do they call jeremiah smith jj,5,not_a_fit,Jeremiah Smith,,Nickname origin; not financial.,gpt-5-mini,2026-11-28T21:56:37Z
+why is there so many earthquakes in california,20,industry,California,(Possible) Discuss economic/insurance exposure from Californian quake clusters.,"Could tie to insurance and rebuilding costs, but query is scientific.",gpt-5-mini,2026-11-28T21:56:37Z
+why so many earthquakes,10,not_a_fit,,,"Scientific explanation, not a finance/company topic.",gpt-5-mini,2026-11-28T21:56:37Z
+why is jeremiah smith called jj,5,not_a_fit,Jeremiah Smith,,Nickname origin; not financial.,gpt-5-mini,2026-11-28T21:56:37Z
+why is there so many earthquakes recently,10,not_a_fit,,,Scientific phenomenon — not a financial/company story.,gpt-5-mini,2026-11-28T21:56:37Z
+how many touchdowns does jeremiah smith have,5,not_a_fit,Jeremiah Smith,,Sports statistics — outside channel focus.,gpt-5-mini,2026-11-28T21:56:37Z
+how many yards does jeremiah smith have,5,not_a_fit,Jeremiah Smith,,Sports statistics — outside channel focus.,gpt-5-mini,2026-11-28T21:56:37Z
+how many tds does jeremiah smith have,5,not_a_fit,Jeremiah Smith,,Sports statistics — outside channel focus.,gpt-5-mini,2026-11-28T21:56:37Z
+how many kids does blueface have,2,not_a_fit,Blueface,,Celebrity gossip — no financial story.,gpt-5-mini,2026-11-28T21:56:37Z
+how much does jeremiah smith make,20,personal_finance,Jeremiah Smith,,"Individual salary possible, but sports focus makes it weak fit.",gpt-5-mini,2026-11-28T21:56:37Z
+stock market 23 hours,60,markets,,Explain global market trading hours and overnight liquidity implications.,Markets/timing topic can be tied to trading volumes and costs.,gpt-5-mini,2026-11-28T21:56:37Z
+stock market hours,72,markets,,"Show regular vs. extended hours, volumes, and who benefits from each window.",Clear market-structure topic relevant to investors and fees.,gpt-5-mini,2026-11-28T21:56:37Z
+world liberty financial stock,55,company,World Liberty Financial,"Investigate the company’s filings, business model and stock performance.",Company-specific stock interest but likely small/opaque firm.,gpt-5-mini,2026-11-28T21:56:37Z
+tua career earnings,25,personal_finance,Tua Tagovailoa,,Athlete earnings — possible but sports-centric and narrow.,gpt-5-mini,2026-11-28T21:56:37Z
+kyle whittingham career earnings,55,personal_finance,Kyle Whittingham,"Outline college coach pay, sources of compensation and university budget impact.",Coach pay ties to university finances and media rights.,gpt-5-mini,2026-11-28T21:56:37Z
+why do earthquakes happen,10,not_a_fit,,,"Geology explanation, not finance-focused.",gpt-5-mini,2026-11-28T21:56:37Z
+why is the sec championship going away,85,industry,SEC (college athletics),"Explain the business forces — TV money, conference realignment, and schedule changes.",Directly about money-driven changes in college sports structure.,gpt-5-mini,2026-11-28T21:56:37Z
+how long does the macy's parade last,60,company,Macy's,"Break down parade costs, sponsorship revenue and marketing ROI for Macy's.",Parade is a corporate marketing event with clear budget/benefit analysis.,gpt-5-mini,2026-11-28T21:56:37Z
+how long does the macy's day parade last,60,company,Macy's,"Break down parade costs, sponsorship revenue and marketing ROI for Macy's.",Parade is a corporate marketing event with clear budget/benefit analysis.,gpt-5-mini,2026-11-28T21:56:37Z
+how long does the macy's thanksgiving day parade last,60,company,Macy's,"Break down parade costs, sponsorship revenue and marketing ROI for Macy's.",Parade is a corporate marketing event with clear budget/benefit analysis.,gpt-5-mini,2026-11-28T21:56:37Z
+how much does a rockette make,62,personal_finance,Rockettes,"Detail Rockettes' pay, employment model and how entertainment wages compare to industry.",Performer pay is a clear compensation/industry economics story.,gpt-5-mini,2026-11-28T21:56:37Z
+how does nba cup work,60,industry,NBA,"Explain format, prize pools, and how the Cup affects team revenues and TV rights.",Competition format ties into league revenue distribution and broadcasting.,gpt-5-mini,2026-11-28T21:56:37Z
+how late does fedex deliver,60,company,FedEx,"Explain FedEx service windows, operational costs and revenue from late/express delivery.",Delivery cutoffs relate to operations and premium pricing.,gpt-5-mini,2026-11-28T21:56:37Z
+nvda stock performance peak decline,92,company,NVIDIA (NVDA),"Chart NVIDIA's rise and any pullbacks, linking revenue drivers and valuation changes.","Clear, timely public-company performance story ideal for financial visuals.",gpt-5-mini,2026-11-28T21:56:37Z
+stock option movie,10,not_a_fit,,,"Ambiguous entertainment query, not a straightforward finance topic.",gpt-5-mini,2026-11-28T21:56:37Z
+tua tagovailoa career earnings,25,personal_finance,Tua Tagovailoa,,Athlete earnings are financial but sports-focused content is lower fit.,gpt-5-mini,2026-11-28T21:56:37Z
+tacko fall career earnings,20,personal_finance,Tacko Fall,,Individual athlete earnings — niche and sports-centric.,gpt-5-mini,2026-11-28T21:56:37Z
+chris paul career earnings,25,personal_finance,Chris Paul,,Athlete earnings possible but outside channel's preferred topics (sports).,gpt-5-mini,2026-11-28T21:56:37Z
+chris paul earnings,25,personal_finance,Chris Paul,,Same as above — individual earnings rather than company/market story.,gpt-5-mini,2026-11-28T21:56:37Z
+sap cyber attack,86,company,SAP,"Explain the attack's potential costs, customer exposure and remediation spending.",Large enterprise software provider impacted — clear financial consequences.,gpt-5-mini,2026-11-28T21:56:37Z
+bp layoffs,78,company,BP,"Break down BP's restructuring: cost savings, severance charges and long-term strategy.",Layoffs are a corporate finance story with clear cost/benefit angles.,gpt-5-mini,2026-11-28T21:56:37Z
+sas layoffs,75,company,SAS,"Cover SAS's workforce cuts, restructuring costs and implications for product delivery.",Layoffs indicate corporate restructuring and budget priorities.,gpt-5-mini,2026-11-28T21:56:37Z
+oracle layoffs 2026,80,company,Oracle,"Examine reported Oracle 2026 cuts, expected savings and impact on cloud growth plans.",Major tech firm layoffs link to strategy and financial forecasts.,gpt-5-mini,2026-11-28T21:56:37Z
+toys r us bankrupt,82,company,"Toys ""R"" Us","Trace Toys ""R"" Us's bankruptcy history, creditors and brand/value timeline.",Bankruptcy story with clear finance/history narrative.,gpt-5-mini,2026-11-28T21:56:37Z
+fidelity bankrupt,70,company,Fidelity,Explain why Fidelity is (or isn't) at risk and protections for customers.,Large-financial-firm solvency concerns are a finance/government topic.,gpt-5-mini,2026-11-28T21:56:37Z
+bank went bankrupt,40,industry,,"(Possible) Explain bank failure mechanics, depositor protections and resolution costs.",Generic but can be shaped into a finance explainer about bank failures.,gpt-5-mini,2026-11-28T21:56:37Z
+france bankrupt,80,economy,France,"Explain sovereign solvency: debt levels, deficits and what 'bankrupt' would mean.",Country solvency is a macro finance topic suitable for the channel.,gpt-5-mini,2026-11-28T21:56:37Z
+bank bankrupt,40,industry,,Explain how bank insolvency works and government protections for depositors.,Generic banking solvency question can be turned into finance explainer.,gpt-5-mini,2026-11-28T21:56:37Z
+is toys r us bankrupt,82,company,"Toys ""R"" Us","Trace Toys ""R"" Us's bankruptcy history, creditors and brand/value timeline.",Direct bankruptcy question ideal for a company-finance video.,gpt-5-mini,2026-11-28T21:56:37Z
+did toys r us go bankrupt,88,company,Toys R Us,"Explain Toys R Us' bankruptcy timeline: what failed, who got paid, asset sales and brand relaunch.","Classic corporate bankruptcy—restructuring, creditor payouts and asset sales to explain with numbers.",gpt-5-mini,2026-11-28T21:56:46Z
