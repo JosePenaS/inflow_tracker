@@ -2034,3 +2034,63 @@ france bankrupt,80,economy,France,"Explain sovereign solvency: debt levels, defi
 bank bankrupt,40,industry,,Explain how bank insolvency works and government protections for depositors.,Generic banking solvency question can be turned into finance explainer.,gpt-5-mini,2026-11-28T21:56:37Z
 is toys r us bankrupt,82,company,"Toys ""R"" Us","Trace Toys ""R"" Us's bankruptcy history, creditors and brand/value timeline.",Direct bankruptcy question ideal for a company-finance video.,gpt-5-mini,2026-11-28T21:56:37Z
 did toys r us go bankrupt,88,company,Toys R Us,"Explain Toys R Us' bankruptcy timeline: what failed, who got paid, asset sales and brand relaunch.","Classic corporate bankruptcy—restructuring, creditor payouts and asset sales to explain with numbers.",gpt-5-mini,2026-11-28T21:56:46Z
+why is mac jones starting against the seahawks,10,not_a_fit,,,"Injury/sports lineup question, no clear money story.",gpt-5-mini,2026-11-29T21:59:27Z
+why is justin herbert not playing today,10,not_a_fit,,,Player availability/injury — not a finance/company topic.,gpt-5-mini,2026-11-29T21:59:27Z
+why isnt brock purdy playing today,10,not_a_fit,,,Sports injury/lineup question without a money angle.,gpt-5-mini,2026-11-29T21:59:27Z
+why isn't justin herbert playing,10,not_a_fit,,,"Sports-specific, no corporate/financial story.",gpt-5-mini,2026-11-29T21:59:27Z
+why is mac jones starting,10,not_a_fit,,,Lineup/injury context; not a finance story.,gpt-5-mini,2026-11-29T21:59:27Z
+why is joe burrow questionable,10,not_a_fit,,,Player health/status — no money/company focus.,gpt-5-mini,2026-11-29T21:59:27Z
+why is justin herbert not playing,10,not_a_fit,,,Duplicate sports availability query; not a fit.,gpt-5-mini,2026-11-29T21:59:27Z
+why isn't purdy playing today,10,not_a_fit,,,Sports/injury query without financial angle.,gpt-5-mini,2026-11-29T21:59:27Z
+why isn't brock purdy playing,10,not_a_fit,,,Same sports-focused question; no money story.,gpt-5-mini,2026-11-29T21:59:27Z
+why is purdy not playing,10,not_a_fit,,,Player availability — not relevant to channel focus.,gpt-5-mini,2026-11-29T21:59:27Z
+why is herbert not playing today,10,not_a_fit,,,Sports/injury query; no corporate/financial content.,gpt-5-mini,2026-11-29T21:59:27Z
+why isnt brock purdy playing,10,not_a_fit,,,Duplicate sports query; not a fit.,gpt-5-mini,2026-11-29T21:59:27Z
+why is purdy not playing today,10,not_a_fit,,,Lineup/injury question lacking a money angle.,gpt-5-mini,2026-11-29T21:59:27Z
+why is brock purdy not playing today,10,not_a_fit,,,Sports status question only; not finance-related.,gpt-5-mini,2026-11-29T21:59:27Z
+why is purdy out,10,not_a_fit,,,Short sports query; no monetary story.,gpt-5-mini,2026-11-29T21:59:27Z
+why isn't brock purdy playing today,10,not_a_fit,,,Repeated sports availability question; not relevant.,gpt-5-mini,2026-11-29T21:59:27Z
+why is brock purdy out,10,not_a_fit,,,"Injury/availability topic, not a financial subject.",gpt-5-mini,2026-11-29T21:59:27Z
+why is giannis coming off the bench,10,not_a_fit,,,Coaching/rotation decision — no company/financial story.,gpt-5-mini,2026-11-29T21:59:27Z
+why is mac jones playing today,10,not_a_fit,,,Sports lineup question; not a fit for finance channel.,gpt-5-mini,2026-11-29T21:59:27Z
+why is herbert out,10,not_a_fit,,,Player health/availability — not a money story.,gpt-5-mini,2026-11-29T21:59:27Z
+why did rocky carroll leave ncis,5,not_a_fit,,,Entertainment/actor departure; no financial/company angle.,gpt-5-mini,2026-11-29T21:59:27Z
+how does overtime work in nfl,5,not_a_fit,,,"Rules explanation, not a finance/company topic.",gpt-5-mini,2026-11-29T21:59:27Z
+how does nfl ot work,5,not_a_fit,,,Sports rules — outside channel's finance focus.,gpt-5-mini,2026-11-29T21:59:27Z
+how much does mariah carey make from all i want for christmas,90,personal_finance,Mariah Carey,"Estimate revenue streams (publishing, recordings, licensing, performances) and annual royalties flow.",Clear royalties/income breakdown opportunity.,gpt-5-mini,2026-11-29T21:59:27Z
+how to claim spacex stock for kids,80,personal_finance,SpaceX,"How parents can hold/private-share access for kids: custodial accounts, gifting, valuation issues.",Private-stock ownership and kids' custody mechanics — strong money angle.,gpt-5-mini,2026-11-29T21:59:27Z
+jepi stock,82,markets,JEPI,"How JEPI generates income, fee structure, holdings, and who it suits.",ETF income-generation story fits channel format.,gpt-5-mini,2026-11-29T21:59:27Z
+"what was the opening price of goog stock on september 26, 2025?",60,markets,Alphabet (GOOG),How to find historical opening prices and why that day's market moved.,Historical-price request; teachable market-data explanation.,gpt-5-mini,2026-11-29T21:59:27Z
+andy dalton career earnings,85,personal_finance,Andy Dalton,"Sankey of Andy Dalton's NFL contracts, signing bonuses, endorsements, post-career income.",Direct money-story: career earnings breakdown suits channel.,gpt-5-mini,2026-11-29T21:59:27Z
+why did andrew luck retire,25,not_a_fit,Andrew Luck,,"Primarily health/quality-of-life story, not focused on finances.",gpt-5-mini,2026-11-29T21:59:27Z
+why is cincinnati called the queen city,5,not_a_fit,Cincinnati,,Historical nickname question; not a finance topic.,gpt-5-mini,2026-11-29T21:59:27Z
+how many sacks does david bailey have,5,not_a_fit,David Bailey,,Player statistic; no company/financial story.,gpt-5-mini,2026-11-29T21:59:27Z
+is the stock market going to be open 23 hours a day,65,markets,US stock market,"Explain trading hours, after-hours markets, proposals for 24/7 markets, and implications.",Policy/market-structure question with financial impacts.,gpt-5-mini,2026-11-29T21:59:27Z
+taylor heinicke career earnings,85,personal_finance,Taylor Heinicke,"Break down Heinicke's NFL salary, bonuses, and likely career earnings with visuals.",Career-earnings breakdown fits channel style.,gpt-5-mini,2026-11-29T21:59:27Z
+victor oladipo career earnings,85,personal_finance,Victor Oladipo,"Sankey of Oladipo's NBA contracts, endorsements, and post-career income estimates.","Direct money story, easy to visualize.",gpt-5-mini,2026-11-29T21:59:27Z
+hpe fiscal 2026 earnings growth,88,company,Hewlett Packard Enterprise (HPE),"What drove HPE's fiscal 2026 earning growth: revenue mix, margins, and segment performance.",Company earnings deep-dive fits channel perfectly.,gpt-5-mini,2026-11-29T21:59:27Z
+justin tucker career earnings,85,personal_finance,Justin Tucker,"Illustrate Tucker's NFL salary progression, bonuses, and endorsements.",Clear career-earnings visualization opportunity.,gpt-5-mini,2026-11-29T21:59:27Z
+ameer abdullah career earnings,70,personal_finance,Ameer Abdullah,Estimate NFL career earnings and contract history with visual breakdown.,Smaller figure but still a money story.,gpt-5-mini,2026-11-29T21:59:27Z
+jimmy clausen career earnings,70,personal_finance,Jimmy Clausen,"Show Clausen's NFL earnings, contracts, and post-football income estimates.",Personal earnings angle fits channel format.,gpt-5-mini,2026-11-29T21:59:27Z
+mac jones career earnings,85,personal_finance,Mac Jones,"Sankey of Mac Jones's rookie contract, incentives, and endorsement income estimates.",Recent player earnings are a clear money story.,gpt-5-mini,2026-11-29T21:59:27Z
+why is iowa not in the big ten championship,20,not_a_fit,University of Iowa,,Sports-scheduling result; limited financial angle.,gpt-5-mini,2026-11-29T21:59:27Z
+why isn't iowa in the big ten championship,20,not_a_fit,University of Iowa,,Repeat sports question; not focused on finance.,gpt-5-mini,2026-11-29T21:59:27Z
+why is it called the iron bowl,5,not_a_fit,,,Historical sports rivalry name; not finance-related.,gpt-5-mini,2026-11-29T21:59:27Z
+why so many earthquakes in california lately,5,not_a_fit,California,,Geology/earthquakes — not a monetary/company topic.,gpt-5-mini,2026-11-29T21:59:27Z
+how long does turkey last in the fridge,1,not_a_fit,,,Food safety question; unrelated to channel focus.,gpt-5-mini,2026-11-29T21:59:27Z
+nvidia stock price prediction 2030,70,markets,NVIDIA,"Model NVIDIA's revenue, margins, and TAM to produce a 2030 valuation range.",Long-term valuation plausible using financial modelling.,gpt-5-mini,2026-11-29T21:59:27Z
+stock market open 23 hours a day,65,markets,US stock market,"Explain current hours, global overlaps, and implications of near-24-hour trading.",Market-structure explanation with economic impacts.,gpt-5-mini,2026-11-29T21:59:27Z
+stock market 23 hours a day,65,markets,US stock market,"Breakdown of trading hours, liquidity, and effects of extended sessions.",Repeat phrasing; same teachable market topic.,gpt-5-mini,2026-11-29T21:59:27Z
+us stock market 23 hours,65,markets,US stock market,"What a 23-hour market would mean for US exchanges, investors, and regulators.",Policy/structure topic with clear money impacts.,gpt-5-mini,2026-11-29T21:59:27Z
+23 hour stock market,65,markets,Global equity markets,Pros/cons of near-24/7 equity trading and who benefits/loses.,Market-hours debate fits channel analysis style.,gpt-5-mini,2026-11-29T21:59:27Z
+pete weber career earnings,60,personal_finance,Pete Weber,"Estimate career earnings from professional bowling, sponsorships, and media work.","Niche sports earnings are a money story, data may be sparse.",gpt-5-mini,2026-11-29T21:59:27Z
+dwight howard career earnings,85,personal_finance,Dwight Howard,"Visualize Howard's NBA contracts, endorsements, and estimated lifetime earnings.",High-profile player's earnings fit channel well.,gpt-5-mini,2026-11-29T21:59:27Z
+darrelle revis career earnings,85,personal_finance,Darrelle Revis,"Sankey of Revis's NFL contracts, guarantees, and endorsement income.",Classic career-earnings video format.,gpt-5-mini,2026-11-29T21:59:27Z
+ben roethlisberger career earnings,88,personal_finance,Ben Roethlisberger,"Break down Roethlisberger's megadeals, guarantees, and career earnings trajectory.",Large contracts make for compelling money story.,gpt-5-mini,2026-11-29T21:59:27Z
+nike layoffs 2026,88,company,Nike,"Analyze Nike's layoffs: cost savings, restructuring, and regional impacts on margins.",Layoffs have clear financial and corporate-impact implications.,gpt-5-mini,2026-11-29T21:59:27Z
+college football layoffs,68,industry,College athletics,"Why programs cut staff: revenue pressures, TV deals, and cost structures.",Industry-level financial pressures create a relevant money story.,gpt-5-mini,2026-11-29T21:59:27Z
+forever 21 bankrupt,75,company,Forever 21,"What Forever 21 bankruptcy means: creditors, landlords, and brand valuation changes.",Retail bankruptcy analysis fits channel format.,gpt-5-mini,2026-11-29T21:59:27Z
+what bank went bankrupt,80,government_finance,,"Explain recent bank failures, FDIC process, deposit insurance, and contagion risk.",Bank failures are major finance/government stories.,gpt-5-mini,2026-11-29T21:59:27Z
+nebraska bankrupt,65,government_finance,State of Nebraska,"If a US state faced insolvency, how finances, bonds, and services would be affected.",State finance mechanics are teachable and relevant.,gpt-5-mini,2026-11-29T21:59:27Z
+bank goes bankrupt,80,government_finance,,"How bank insolvency works: balance-sheet problems, regulators, and depositor protections.",Bankruptcy/failure mechanics fit the channel's money-focus.,gpt-5-mini,2026-11-29T21:59:27Z
+pizza hut bankrupt,50,company,Pizza Hut,Distinguish franchisee vs corporate issues and financial implications of a Pizza Hut collapse.,Possible corporate/franchise finance angle but less likely.,gpt-5-mini,2026-11-29T21:59:27Z
