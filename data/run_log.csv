@@ -539,3 +539,21 @@ run_id,run_time_chile,window,seed,status,http,n_rising,note
 2026-11-29 21:47,2026-11-29 18:47,24h,earnings,ok,200,19,
 2026-11-29 21:47,2026-11-29 18:47,24h,layoffs,ok,200,24,
 2026-11-29 21:47,2026-11-29 18:47,24h,bankrupt,ok,200,8,
+2026-12-01 16:06,2026-12-01 13:06,1h,why,ok,200,1,
+2026-12-01 16:06,2026-12-01 13:06,1h,how does,ok,200,1,
+2026-12-01 16:06,2026-12-01 13:06,1h,stock,empty,200,0,no rising queries in this window
+2026-12-01 16:06,2026-12-01 13:06,1h,earnings,ok,200,4,
+2026-12-01 16:06,2026-12-01 13:06,1h,layoffs,ok,200,4,
+2026-12-01 16:06,2026-12-01 13:06,1h,bankrupt,empty,200,0,no rising queries in this window
+2026-12-01 16:06,2026-12-01 13:06,4h,why,ok,200,4,
+2026-12-01 16:06,2026-12-01 13:06,4h,how does,ok,200,4,
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,ok,200,15,
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,ok,200,17,
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,ok,200,15,
+2026-12-01 16:06,2026-12-01 13:06,4h,bankrupt,empty,200,0,no rising queries in this window
+2026-12-01 16:06,2026-12-01 13:06,24h,why,rate_limited,429,0,related-queries request failed
+2026-12-01 16:06,2026-12-01 13:06,24h,how does,ok,200,1,
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,ok,200,16,
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,ok,200,25,
+2026-12-01 16:06,2026-12-01 13:06,24h,layoffs,rate_limited,429,0,related-queries request failed
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,ok,200,6,

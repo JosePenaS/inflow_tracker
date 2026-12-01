@@ -4712,3 +4712,116 @@ run_id,run_time_chile,window,seed,rank,query,value_raw,growth_pct,is_breakout,tr
 2026-11-29 21:47,2026-11-29 18:47,24h,bankrupt,6,bank goes bankrupt,+70%,70,FALSE,https://trends.google.com/trends/explore?q=bank%20goes%20bankrupt&date=now%201-d&geo=US&hl=en-US
 2026-11-29 21:47,2026-11-29 18:47,24h,bankrupt,7,pizza hut bankrupt,+50%,50,FALSE,https://trends.google.com/trends/explore?q=pizza%20hut%20bankrupt&date=now%201-d&geo=US&hl=en-US
 2026-11-29 21:47,2026-11-29 18:47,24h,bankrupt,8,fidelity bankrupt,+50%,50,FALSE,https://trends.google.com/trends/explore?q=fidelity%20bankrupt&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,why,1,why are viruses used in gene therapy?,+600%,600,FALSE,https://trends.google.com/trends/explore?q=why%20are%20viruses%20used%20in%20gene%20therapy%3F&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,how does,1,how long does alcohol stay in your system,+150%,150,FALSE,https://trends.google.com/trends/explore?q=how%20long%20does%20alcohol%20stay%20in%20your%20system&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,earnings,1,orcl earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=orcl%20earnings%20date&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,earnings,2,msft earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=msft%20earnings%20date&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,earnings,3,crwd earnings date,+80%,80,FALSE,https://trends.google.com/trends/explore?q=crwd%20earnings%20date&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,earnings,4,brandon aiyuk career earnings,+60%,60,FALSE,https://trends.google.com/trends/explore?q=brandon%20aiyuk%20career%20earnings&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,layoffs,1,boeing layoffs 2026,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=boeing%20layoffs%202026&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,layoffs,2,boeing layoffs,+190%,190,FALSE,https://trends.google.com/trends/explore?q=boeing%20layoffs&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,layoffs,3,amazon layoffs,+80%,80,FALSE,https://trends.google.com/trends/explore?q=amazon%20layoffs&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,1h,layoffs,4,amazon layoffs today,+50%,50,FALSE,https://trends.google.com/trends/explore?q=amazon%20layoffs%20today&date=now%201-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,why,1,why are viruses used in gene therapy?,"+1,000%",1000,FALSE,https://trends.google.com/trends/explore?q=why%20are%20viruses%20used%20in%20gene%20therapy%3F&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,why,2,why is oil up today,+750%,750,FALSE,https://trends.google.com/trends/explore?q=why%20is%20oil%20up%20today&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,why,3,why are flags at half mast today,+160%,160,FALSE,https://trends.google.com/trends/explore?q=why%20are%20flags%20at%20half%20mast%20today&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,why,4,why is black friday called black friday,+140%,140,FALSE,https://trends.google.com/trends/explore?q=why%20is%20black%20friday%20called%20black%20friday&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,how does,1,how many moons does jupiter have,"+1,800%",1800,FALSE,https://trends.google.com/trends/explore?q=how%20many%20moons%20does%20jupiter%20have&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,how does,2,how many moons does saturn have,"+1,750%",1750,FALSE,https://trends.google.com/trends/explore?q=how%20many%20moons%20does%20saturn%20have&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,how does,3,how many reindeer does santa have,+190%,190,FALSE,https://trends.google.com/trends/explore?q=how%20many%20reindeer%20does%20santa%20have&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,how does,4,how much money does elon musk have,+160%,160,FALSE,https://trends.google.com/trends/explore?q=how%20much%20money%20does%20elon%20musk%20have&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,1,cerebras stock,+150%,150,FALSE,https://trends.google.com/trends/explore?q=cerebras%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,2,sp500,+140%,140,FALSE,https://trends.google.com/trends/explore?q=sp500&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,3,dow jones,+120%,120,FALSE,https://trends.google.com/trends/explore?q=dow%20jones&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,4,s&p 500,+90%,90,FALSE,https://trends.google.com/trends/explore?q=s%26p%20500&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,5,nasdaq today,+90%,90,FALSE,https://trends.google.com/trends/explore?q=nasdaq%20today&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,6,adobe stock,+60%,60,FALSE,https://trends.google.com/trends/explore?q=adobe%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,7,djia,+60%,60,FALSE,https://trends.google.com/trends/explore?q=djia&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,8,s and p 500,+60%,60,FALSE,https://trends.google.com/trends/explore?q=s%20and%20p%20500&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,9,sls stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=sls%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,10,ttwo stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=ttwo%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,11,voo,+50%,50,FALSE,https://trends.google.com/trends/explore?q=voo&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,12,voo stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=voo%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,13,microsoft stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=microsoft%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,14,microsoft stock price,+40%,40,FALSE,https://trends.google.com/trends/explore?q=microsoft%20stock%20price&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,stock,15,wmt stock,+40%,40,FALSE,https://trends.google.com/trends/explore?q=wmt%20stock&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,1,avgo earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=avgo%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,2,brandon aiyuk career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=brandon%20aiyuk%20career%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,3,pltr earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=pltr%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,4,kyle singler career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=kyle%20singler%20career%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,5,copart earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=copart%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,6,mu stock earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=mu%20stock%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,7,kirk cousins career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=kirk%20cousins%20career%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,8,orcl earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=orcl%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,9,nvidia earnings report,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=nvidia%20earnings%20report&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,10,rubrik earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=rubrik%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,11,kevin kisner career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=kevin%20kisner%20career%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,12,mrvl stock earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=mrvl%20stock%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,13,gme earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=gme%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,14,crm earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=crm%20earnings%20date&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,15,crwd earnings,+90%,90,FALSE,https://trends.google.com/trends/explore?q=crwd%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,16,nvda earnings,+60%,60,FALSE,https://trends.google.com/trends/explore?q=nvda%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,earnings,17,gme earnings,+50%,50,FALSE,https://trends.google.com/trends/explore?q=gme%20earnings&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,1,amazon layoffs today,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=amazon%20layoffs%20today&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,2,boeing layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=boeing%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,3,fidelity layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=fidelity%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,4,amazon layoffs 2026,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=amazon%20layoffs%202026&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,5,kroger layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=kroger%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,6,adobe layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=adobe%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,7,verizon layoffs 2026,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=verizon%20layoffs%202026&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,8,oracle layoffs 2026,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=oracle%20layoffs%202026&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,9,novo nordisk layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=novo%20nordisk%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,10,fiserv layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=fiserv%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,11,pepsico layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=pepsico%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,12,drata layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=drata%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,13,servicenow layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=servicenow%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,14,blind amazon layoffs,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=blind%20amazon%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,4h,layoffs,15,amazon layoffs,+300%,300,FALSE,https://trends.google.com/trends/explore?q=amazon%20layoffs&date=now%204-H&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,how does,1,how long does cyber monday last,+40%,40,FALSE,https://trends.google.com/trends/explore?q=how%20long%20does%20cyber%20monday%20last&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,1,rbrk stock,+400%,400,FALSE,https://trends.google.com/trends/explore?q=rbrk%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,2,bloom energy stock,+200%,200,FALSE,https://trends.google.com/trends/explore?q=bloom%20energy%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,3,cbrs stock,+110%,110,FALSE,https://trends.google.com/trends/explore?q=cbrs%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,4,anthropic,+70%,70,FALSE,https://trends.google.com/trends/explore?q=anthropic&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,5,dow jones,+60%,60,FALSE,https://trends.google.com/trends/explore?q=dow%20jones&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,6,goog stock,+60%,60,FALSE,https://trends.google.com/trends/explore?q=goog%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,7,ant,+60%,60,FALSE,https://trends.google.com/trends/explore?q=ant&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,8,dow jones today,+60%,60,FALSE,https://trends.google.com/trends/explore?q=dow%20jones%20today&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,9,ant stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=ant%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,10,panw stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=panw%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,11,ant stock price,+50%,50,FALSE,https://trends.google.com/trends/explore?q=ant%20stock%20price&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,12,anthropic stock,+50%,50,FALSE,https://trends.google.com/trends/explore?q=anthropic%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,13,djia,+50%,50,FALSE,https://trends.google.com/trends/explore?q=djia&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,14,alphabet stock price,+40%,40,FALSE,https://trends.google.com/trends/explore?q=alphabet%20stock%20price&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,15,anthropic stock price,+40%,40,FALSE,https://trends.google.com/trends/explore?q=anthropic%20stock%20price&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,stock,16,nasdaq today,+40%,40,FALSE,https://trends.google.com/trends/explore?q=nasdaq%20today&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,1,haloti ngata career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=haloti%20ngata%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,2,nio earnings date,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=nio%20earnings%20date&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,3,adam henrique career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=adam%20henrique%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,4,greg oden career earnings,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=greg%20oden%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,5,kyle singler career earnings,+900%,900,FALSE,https://trends.google.com/trends/explore?q=kyle%20singler%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,6,baker mayfield career earnings,+650%,650,FALSE,https://trends.google.com/trends/explore?q=baker%20mayfield%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,7,adam thielen career earnings,+500%,500,FALSE,https://trends.google.com/trends/explore?q=adam%20thielen%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,8,sndk earnings date,+350%,350,FALSE,https://trends.google.com/trends/explore?q=sndk%20earnings%20date&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,9,okta earnings,+350%,350,FALSE,https://trends.google.com/trends/explore?q=okta%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,10,jason witten career earnings,+300%,300,FALSE,https://trends.google.com/trends/explore?q=jason%20witten%20career%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,11,rubrik earnings,+300%,300,FALSE,https://trends.google.com/trends/explore?q=rubrik%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,12,nio earnings,+250%,250,FALSE,https://trends.google.com/trends/explore?q=nio%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,13,crwd earnings date,+200%,200,FALSE,https://trends.google.com/trends/explore?q=crwd%20earnings%20date&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,14,mrvl stock earnings date,+200%,200,FALSE,https://trends.google.com/trends/explore?q=mrvl%20stock%20earnings%20date&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,15,mrvl earnings,+190%,190,FALSE,https://trends.google.com/trends/explore?q=mrvl%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,16,crdo earnings,+180%,180,FALSE,https://trends.google.com/trends/explore?q=crdo%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,17,mrvl earnings date,+130%,130,FALSE,https://trends.google.com/trends/explore?q=mrvl%20earnings%20date&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,18,marvell earnings,+130%,130,FALSE,https://trends.google.com/trends/explore?q=marvell%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,19,avgo earnings,+110%,110,FALSE,https://trends.google.com/trends/explore?q=avgo%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,20,nvda stock,+80%,80,FALSE,https://trends.google.com/trends/explore?q=nvda%20stock&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,21,oracle earnings,+80%,80,FALSE,https://trends.google.com/trends/explore?q=oracle%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,22,earnings today,+70%,70,FALSE,https://trends.google.com/trends/explore?q=earnings%20today&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,23,earnings calendar,+60%,60,FALSE,https://trends.google.com/trends/explore?q=earnings%20calendar&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,24,mu earnings,+50%,50,FALSE,https://trends.google.com/trends/explore?q=mu%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,earnings,25,nvda earnings,+50%,50,FALSE,https://trends.google.com/trends/explore?q=nvda%20earnings&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,1,truth social bankrupt,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=truth%20social%20bankrupt&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,2,bankrupt so to speak,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=bankrupt%20so%20to%20speak&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,3,what happens when you go bankrupt,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=what%20happens%20when%20you%20go%20bankrupt&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,4,eddie bauer bankrupt,Breakout,5000,TRUE,https://trends.google.com/trends/explore?q=eddie%20bauer%20bankrupt&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,5,is wendys going bankrupt,+50%,50,FALSE,https://trends.google.com/trends/explore?q=is%20wendys%20going%20bankrupt&date=now%201-d&geo=US&hl=en-US
+2026-12-01 16:06,2026-12-01 13:06,24h,bankrupt,6,how many casinos did trump bankrupt,+40%,40,FALSE,https://trends.google.com/trends/explore?q=how%20many%20casinos%20did%20trump%20bankrupt&date=now%201-d&geo=US&hl=en-US
