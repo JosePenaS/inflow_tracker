@@ -2131,3 +2131,79 @@ oracle earnings,88,company,Oracle (ORCL),"Dive into Oracle earnings: cloud growt
 truth social bankrupt,65,company,Truth Social (Truth Social Technologies),"Explain bankruptcy implications for Truth Social: creditors, users, and parent-company fallout.",Bankruptcy has clear financial consequences for company stakeholders.,gpt-5-mini,2026-12-01T16:36:08Z
 bankrupt so to speak,10,not_a_fit,,,Ambiguous phrase; no clear finance/company angle.,gpt-5-mini,2026-12-01T16:36:08Z
 what happens when you go bankrupt,64,personal_finance,,"Explain personal bankruptcy types, asset/exemption rules, credit impacts, and long-term costs.",Direct personal finance topic with clear money consequences.,gpt-5-mini,2026-12-01T16:36:08Z
+why is my spotify wrapped not working,20,not_a_fit,,,"Product troubleshooting, no clear money/company story.",gpt-5-mini,2026-12-02T21:51:21Z
+how much does ddg make a month,80,company,DuckDuckGo,Estimate DuckDuckGo's monthly revenue and explain its ad/search business model.,Direct company revenue question.,gpt-5-mini,2026-12-02T21:51:21Z
+how much does invisalign cost,75,personal_finance,Align Technology / Invisalign,"Break down Invisalign treatment costs, insurance help, and Align's pricing model.",Personal healthcare cost with company angle.,gpt-5-mini,2026-12-02T21:51:21Z
+how long does spotify wrapped last,20,not_a_fit,,,"Product/feature question, not a finance story.",gpt-5-mini,2026-12-02T21:51:21Z
+how does spotify know my age,20,not_a_fit,,,"Privacy/technical question, no money angle.",gpt-5-mini,2026-12-02T21:51:21Z
+ntsk stock,60,markets,NTSK (ticker),"Quick explainer of NTSK ticker: recent moves, revenue drivers, and what to watch.",Ticker search implies investor interest; needs company context.,gpt-5-mini,2026-12-02T21:51:21Z
+snow stock,90,markets,Snowflake,"Why Snowflake (SNOW) is trading like this — revenue growth, customer adds, valuation drivers.",Clear public company money story.,gpt-5-mini,2026-12-02T21:51:21Z
+crm stock price,85,markets,Salesforce (CRM),"What’s moving Salesforce stock — subscription revenue, margins and guidance implications.",Company valuation question.,gpt-5-mini,2026-12-02T21:51:21Z
+snowflake stock,90,markets,Snowflake,"Snowflake's business model, revenue mix and why investors value its growth.",Core public company story.,gpt-5-mini,2026-12-02T21:51:21Z
+mdb stock,80,markets,MongoDB (MDB),"MongoDB stock explainer: cloud revenue growth, key metrics and profitability outlook.","Public cloud database company, clear finance angle.",gpt-5-mini,2026-12-02T21:51:21Z
+ntsk earnings,70,markets,NTSK (ticker),"NTSK earnings preview/review: revenue, profitability and near-term catalysts.",Earnings search; relevant if company is public.,gpt-5-mini,2026-12-02T21:51:21Z
+snowflake earnings call,90,company,Snowflake,"Key takeaways from Snowflake's earnings call: ARR, guidance, and investor implications.",Earnings call directly affects company finances.,gpt-5-mini,2026-12-02T21:51:21Z
+bmo stock,80,markets,BMO (Bank of Montreal),"Bank of Montreal stock: interest-rate sensitivity, earnings and dividend outlook.","Bank stock, clear money story.",gpt-5-mini,2026-12-02T21:51:21Z
+crm stock earnings,85,markets,Salesforce,"Salesforce earnings breakdown: revenue, subscription trends and margin drivers.",Earnings-focused company query.,gpt-5-mini,2026-12-02T21:51:21Z
+crm earnings,85,company,Salesforce,"Explain Salesforce's latest earnings: growth, margins, and guidance significance.",Earnings are central finance content.,gpt-5-mini,2026-12-02T21:51:21Z
+crm earnings call,85,company,Salesforce,Top takeaways from Salesforce's earnings call and what it means for investors.,Call reveals management priorities and forecasts.,gpt-5-mini,2026-12-02T21:51:21Z
+snow earnings,80,company,Snowflake,"Breaking down Snowflake's earnings: revenue beats, margin trends, and guidance context.",Earnings-related query about a public company.,gpt-5-mini,2026-12-02T21:51:21Z
+snowflake,85,company,Snowflake,"Explainer of Snowflake's revenue streams, customer base, and path to profit.",Core company profile fits channel.,gpt-5-mini,2026-12-02T21:51:21Z
+snow stock earnings,88,markets,Snowflake,How Snowflake's earnings moved its stock and why investors reacted.,Earnings impact on valuation is a classic money story.,gpt-5-mini,2026-12-02T21:51:21Z
+salesforce earnings,90,company,Salesforce,"Salesforce earnings explained: revenue composition, margins, and forward guidance.",Major company earnings topic.,gpt-5-mini,2026-12-02T21:51:21Z
+salesforce earnings report,90,company,Salesforce,Walk through Salesforce's earnings report and the financial highlights investors care about.,Earnings report has direct financial implications.,gpt-5-mini,2026-12-02T21:51:21Z
+snowflake earnings,90,company,Snowflake,Deep dive into Snowflake's latest earnings and the implications for growth/valuation.,High-impact company earnings story.,gpt-5-mini,2026-12-02T21:51:21Z
+snow earnings report,88,company,Snowflake,"Summarize Snowflake's earnings report: revenue, guidance and margin takeaways.",Earnings report search; strong finance angle.,gpt-5-mini,2026-12-02T21:51:21Z
+crm earnings report,88,company,Salesforce,Salesforce earnings report breakdown: key numbers and investor implications.,Report-focused finance topic.,gpt-5-mini,2026-12-02T21:51:21Z
+salesforce earnings call,90,company,Salesforce,Highlight the most important parts of Salesforce's earnings call for investors.,Earnings call drives company narrative.,gpt-5-mini,2026-12-02T21:51:21Z
+salesforce q3 earnings,90,company,Salesforce,"Salesforce Q3 results: ARR, revenue, and guidance analysis.",Quarterly earnings interest.,gpt-5-mini,2026-12-02T21:51:21Z
+todays earnings,80,markets,,Today's earnings calendar: which big companies report and what to watch.,Earnings calendar roundup fits channel format.,gpt-5-mini,2026-12-02T21:51:21Z
+c3.ai earnings,80,company,C3.ai,"C3.ai earnings: revenue growth, customer concentration and profitability path.",AI company earnings are topical and financial.,gpt-5-mini,2026-12-02T21:51:21Z
+snowflake earnings date,85,markets,Snowflake,When Snowflake reports and the metrics to watch on earnings day.,Date search signals investor interest.,gpt-5-mini,2026-12-02T21:51:21Z
+jk dobbins career earnings,20,not_a_fit,,,Sports salary question; channel avoids sports-focused topics.,gpt-5-mini,2026-12-02T21:51:21Z
+yahoo earnings calendar,75,markets,Yahoo Finance,How to use Yahoo's earnings calendar and which reports matter this week.,Tool-related but market-focused.,gpt-5-mini,2026-12-02T21:51:21Z
+earnings report today,80,markets,,Roundup of today's earnings reports and their sector implications.,Earnings roundup suits the channel.,gpt-5-mini,2026-12-02T21:51:21Z
+flock safety layoffs 28 percent,75,company,Flock Safety,"Flock Safety layoffs: scale, rationale, and expected financial savings.",Layoffs are a company cost-cutting story.,gpt-5-mini,2026-12-02T21:51:21Z
+yahoo layoffs today,80,company,Yahoo,"Yahoo layoffs explained: how many, why, and impact on ad and product operations.",Layoffs tie directly to company finances.,gpt-5-mini,2026-12-02T21:51:21Z
+boston medical center layoffs,75,company,Boston Medical Center,Why Boston Medical Center cut roles and the budget pressures behind it.,Healthcare layoffs reflect financial strain.,gpt-5-mini,2026-12-02T21:51:21Z
+yahoo layoffs,80,company,Yahoo,Analyze Yahoo's layoffs and the balance between costs and ad revenue challenges.,Company restructuring has clear financial implications.,gpt-5-mini,2026-12-02T21:51:21Z
+alcon layoffs,75,company,Alcon,"Alcon layoffs: business reasons, expected savings, and product implications.",Corporate restructuring affects margins and operations.,gpt-5-mini,2026-12-02T21:51:21Z
+amazon layoffs reddit,70,company,Amazon,Roundup of reported Amazon layoffs: impacted areas and cost-savings rationale.,Layoff chatter implies corporate financial adjustments.,gpt-5-mini,2026-12-02T21:51:21Z
+meritage homes layoffs,70,company,Meritage Homes,Meritage Homes layoffs and what slowing housing demand means for builder finances.,Homebuilder cuts relate to market and company finances.,gpt-5-mini,2026-12-02T21:51:21Z
+why did warren buffett die,10,not_a_fit,,,"False death rumor/gossip, not a finance topic.",gpt-5-mini,2026-12-02T21:51:21Z
+why was dutch dowdell arrested in washington dc after claiming to be a gta character,5,not_a_fit,,,"Crime/viral stunt, no company or money story.",gpt-5-mini,2026-12-02T21:51:21Z
+why cant i see my spotify wrapped,20,not_a_fit,,,"User troubleshooting, not financial content.",gpt-5-mini,2026-12-02T21:51:21Z
+why isn't my spotify wrapped showing up,20,not_a_fit,,,Technical/user issue; no money angle.,gpt-5-mini,2026-12-02T21:51:21Z
+why is the mlb lockout happening,15,not_a_fit,MLB,,Sports labor dispute; channel avoids sports topics.,gpt-5-mini,2026-12-02T21:51:21Z
+why is my spotify wrapped not out,20,not_a_fit,,,"Product timing question, not a finance story.",gpt-5-mini,2026-12-02T21:51:21Z
+why is mlb having a lockout,15,not_a_fit,MLB,,"Sports-focused topic, outside channel scope.",gpt-5-mini,2026-12-02T21:51:21Z
+why is there a mlb lockout,15,not_a_fit,MLB,,Labor/sports story; not a fit for this channel.,gpt-5-mini,2026-12-02T21:51:21Z
+why is john wayne airport being renamed,25,not_a_fit,John Wayne Airport,,Civic/renaming issue; limited direct financial angle.,gpt-5-mini,2026-12-02T21:51:21Z
+why did gas prices go up today,85,economy,US fuel market,"Explain today's gas price rise: oil, refining, taxes, supply and demand effects.",Direct consumer/economy money impact.,gpt-5-mini,2026-12-02T21:51:21Z
+explain how to find your spotify wrapped and why it might not show up,20,not_a_fit,,,"How-to troubleshooting, not a money/company explanation.",gpt-5-mini,2026-12-02T21:51:21Z
+how many kids does warren buffett have,10,not_a_fit,,,"Personal/biography trivia, not a finance topic.",gpt-5-mini,2026-12-02T21:51:21Z
+how much does an abortion cost,70,personal_finance,,"Break down abortion costs by provider, region, insurance and public funding differences.",Direct cost question with policy and budget implications.,gpt-5-mini,2026-12-02T21:51:21Z
+how much does it cost to ship a car,70,personal_finance,,"Car shipping costs explained: distance, transport method, insurance and business pricing.",Practical cost breakdown relevant to personal finance.,gpt-5-mini,2026-12-02T21:51:21Z
+berkshire hathaway stock class a,90,markets,Berkshire Hathaway Class A (BRK.A),"What BRK.A shares represent, pricing mechanics, and shareholder economics explained.",Major company/stock topic with clear finance angle.,gpt-5-mini,2026-12-02T21:51:21Z
+berkshire hathaway,90,company,Berkshire Hathaway,"How Berkshire Hathaway makes money: operating businesses, insurance float, and investments.",Classic company profile fit for the channel.,gpt-5-mini,2026-12-02T21:51:21Z
+berkshire stock,85,markets,Berkshire Hathaway,"Berkshire stock overview: BRK.A vs BRK.B, performance and intrinsic value drivers.",Stock-focused investor interest.,gpt-5-mini,2026-12-02T21:51:21Z
+brk a stock,85,markets,Berkshire Hathaway BRK.A,"Explain BRK.A mechanics, valuation and why it's so expensive per share.",Share-class and valuation question.,gpt-5-mini,2026-12-02T21:51:21Z
+berkshire hathaway stock price,85,markets,Berkshire Hathaway,"Put Berkshire's current price in context: NAV, portfolio moves and underlying businesses.",Price enquiry with clear financial context.,gpt-5-mini,2026-12-02T21:51:21Z
+brk b stock,85,markets,Berkshire Hathaway BRK.B,"BRK.B explained: retail access to Berkshire, voting differences and performance.",Share-class explanation fits channel style.,gpt-5-mini,2026-12-02T21:51:21Z
+coca cola stock,85,markets,Coca-Cola (KO),"Coca‑Cola's revenue model, margins, brand moat and dividend sustainability explained.",Household company with clear money story.,gpt-5-mini,2026-12-02T21:51:21Z
+nerlens noel career earnings,10,not_a_fit,Nerlens Noel,,Sports/celebrity earnings — not a company or government finance story.,gpt-5-mini,2026-12-02T21:51:48Z
+kevin porter jr career earnings,10,not_a_fit,Kevin Porter Jr,,"Individual athlete earnings; sports-focused, not a channel fit.",gpt-5-mini,2026-12-02T21:51:48Z
+warren sapp career earnings,10,not_a_fit,Warren Sapp,,"Former athlete earnings — celebrity/sports, outside core channel themes.",gpt-5-mini,2026-12-02T21:51:48Z
+macys earnings,90,company,Macy's,"Break down Macy's revenue, store vs online mix, costs and margin drivers.",Clear corporate earnings with revenue/cost/profit story.,gpt-5-mini,2026-12-02T21:51:48Z
+von miller career earnings,10,not_a_fit,Von Miller,,Sports/celebrity money story — not aligned with channel focus.,gpt-5-mini,2026-12-02T21:51:48Z
+netskope earnings,80,company,Netskope,"Explain Netskope's revenue growth, customer mix, margins and cash burn.",Cloud-security company earnings offer clear revenue/cost analysis.,gpt-5-mini,2026-12-02T21:51:48Z
+macys q3 2026 earnings results,95,company,Macy's,"Macy's Q3 2026: sankey of quarter revenue, operating costs, and net profit drivers.",Quarterly report provides numbers ideal for Sankey-style breakdown.,gpt-5-mini,2026-12-02T21:51:48Z
+bmo earnings,85,company,BMO (Bank of Montreal),"Break down BMO's interest income, trading, provisions, and net profit sources.",Bank earnings map neatly to interest/cost and profit flows.,gpt-5-mini,2026-12-02T21:51:48Z
+techcrunch layoffs,60,company,TechCrunch,"Why TechCrunch cut staff — ad revenue trends, subscription economics, parent-company pressures.",Media layoffs can be tied to declining ad/subscription revenues.,gpt-5-mini,2026-12-02T21:51:48Z
+jetbrains layoffs,70,company,JetBrains,"JetBrains layoffs: revenue growth versus profitability, R&D and payroll tradeoffs.",Developer-tools company financial pressures make a clear costs story.,gpt-5-mini,2026-12-02T21:51:48Z
+bitdefender layoffs,65,company,Bitdefender,Bitdefender layoffs explained with cybersecurity market revenue pressure and cost structure.,Cybersecurity firm cuts reflect financial and market dynamics.,gpt-5-mini,2026-12-02T21:51:48Z
+business insider layoffs,60,company,Business Insider,"Business Insider layoffs: parent company strategy, ad declines and subscription revenue reality.",Media company layoffs reflect advertising and subscription revenue shifts.,gpt-5-mini,2026-12-02T21:51:48Z
+abbvie layoffs,75,company,AbbVie,"AbbVie layoffs: pipeline, patent cliffs, R&D vs cost-cutting impact on margins.",Pharma restructuring ties directly to revenue and R&D spending.,gpt-5-mini,2026-12-02T21:51:48Z
+goodreads layoffs,60,company,Goodreads (Amazon),Goodreads layoffs as part of Amazon's cost allocation — small services vs core business.,Small-unit cuts within big tech reflect parent-company budgeting choices.,gpt-5-mini,2026-12-02T21:51:48Z
+tampa bay times layoffs,60,company,Tampa Bay Times,"Tampa Bay Times layoffs: local newspaper revenue mix, subscriptions versus advertising declines.",Newspaper finances and revenue shifts explain staff reductions.,gpt-5-mini,2026-12-02T21:51:48Z
+aws layoffs,90,company,AWS (Amazon Web Services),"AWS layoffs: cloud revenue growth, margin pressures, and cost per employee analysis.",Major cloud division cuts have clear financial and market implications.,gpt-5-mini,2026-12-02T21:51:48Z
