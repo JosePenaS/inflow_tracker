@@ -593,3 +593,21 @@ run_id,run_time_chile,window,seed,status,http,n_rising,note
 2026-12-03 16:35,2026-12-03 13:35,24h,earnings,skipped,,0,skipped after repeated rate limiting
 2026-12-03 16:35,2026-12-03 13:35,24h,layoffs,skipped,,0,skipped after repeated rate limiting
 2026-12-03 16:35,2026-12-03 13:35,24h,bankrupt,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,1h,why,rate_limited,429,0,related-queries request failed
+2026-12-04 01:06,2026-12-03 22:06,1h,how does,rate_limited,429,0,related-queries request failed
+2026-12-04 01:06,2026-12-03 22:06,1h,stock,rate_limited,429,0,related-queries request failed
+2026-12-04 01:06,2026-12-03 22:06,1h,earnings,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,1h,layoffs,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,1h,bankrupt,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,why,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,how does,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,stock,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,earnings,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,layoffs,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,4h,bankrupt,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,why,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,how does,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,stock,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,earnings,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,layoffs,skipped,,0,skipped after repeated rate limiting
+2026-12-04 01:06,2026-12-03 22:06,24h,bankrupt,skipped,,0,skipped after repeated rate limiting
