@@ -2207,3 +2207,53 @@ abbvie layoffs,75,company,AbbVie,"AbbVie layoffs: pipeline, patent cliffs, R&D v
 goodreads layoffs,60,company,Goodreads (Amazon),Goodreads layoffs as part of Amazon's cost allocation — small services vs core business.,Small-unit cuts within big tech reflect parent-company budgeting choices.,gpt-5-mini,2026-12-02T21:51:48Z
 tampa bay times layoffs,60,company,Tampa Bay Times,"Tampa Bay Times layoffs: local newspaper revenue mix, subscriptions versus advertising declines.",Newspaper finances and revenue shifts explain staff reductions.,gpt-5-mini,2026-12-02T21:51:48Z
 aws layoffs,90,company,AWS (Amazon Web Services),"AWS layoffs: cloud revenue growth, margin pressures, and cost per employee analysis.",Major cloud division cuts have clear financial and market implications.,gpt-5-mini,2026-12-02T21:51:48Z
+why is ms rachel getting canceled,5,not_a_fit,,,Creator controversy — no clear company or money story.,gpt-5-mini,2026-12-04T22:17:41Z
+why is troy aikman leaving espn,40,company,ESPN,"Analyze how Aikman's exit could affect ESPN's talent costs, ratings and ad revenue.",Possible corporate/ratings impact but mainly sports/celebrity news.,gpt-5-mini,2026-12-04T22:17:41Z
+why is john bolton going to prison,10,not_a_fit,,,Criminal/legal story with no direct finance company angle.,gpt-5-mini,2026-12-04T22:17:41Z
+why was savannah guthrie absent from today following the new nancy guthrie letter,5,not_a_fit,,,"Personal/celebrity news, not a money story.",gpt-5-mini,2026-12-04T22:17:41Z
+how long does the flu last,0,not_a_fit,,,"Medical/health question, no company/government finance angle.",gpt-5-mini,2026-12-04T22:17:41Z
+mod stock,82,company,Moderna,"Break down Moderna's recent revenue mix, vaccine sales, R&D spending and cash runway.",Clear company/stock story; explain revenue and cost drivers.,gpt-5-mini,2026-12-04T22:17:41Z
+ba stock,88,company,Boeing,"Show Boeing's revenue split (commercial vs defense), production costs and cash flow pressures.",Strong company financial story tied to production and orders.,gpt-5-mini,2026-12-04T22:17:41Z
+why is bitcoin crashing,86,markets,Bitcoin,"Sankey of recent BTC flows: selling pressure, ETF/fiat flows and macro influences.",Market/crypto story with clear money flows to explain.,gpt-5-mini,2026-12-04T22:17:41Z
+why is bitcoin down,80,markets,Bitcoin,"Explain Bitcoin price drivers, liquidity, and macro factors reducing demand.",Repeat crypto market query — fits channel well.,gpt-5-mini,2026-12-04T22:17:41Z
+why bitcoin is falling,80,markets,Bitcoin,"Visualize sell-side pressure, miner/institutional activity, and interest rate effects on BTC.",Same market-focused angle as other BTC queries.,gpt-5-mini,2026-12-04T22:17:41Z
+nidal hasan why did he do it,5,not_a_fit,,,Crime/terrorism topic without a money story.,gpt-5-mini,2026-12-04T22:17:41Z
+why did bitcoin drop so much,82,markets,Bitcoin,"Trace big BTC price drops: exchange flows, liquidation cascades, and macro catalysts.",Clear market explanation opportunity.,gpt-5-mini,2026-12-04T22:17:41Z
+why are they changing the name of john wayne airport,12,not_a_fit,,,Cultural/renaming issue; minimal government finance angle.,gpt-5-mini,2026-12-04T22:17:41Z
+gopro stock,81,company,GoPro,"Break down GoPro's revenue by hardware, accessories and subscription services and margins.",Company/stock topic fits well.,gpt-5-mini,2026-12-04T22:17:41Z
+microstrategy stock,92,company,MicroStrategy,Explain MicroStrategy's operating business versus huge Bitcoin holdings and balance-sheet risk.,Clear money story mixing corporate finance and BTC exposure.,gpt-5-mini,2026-12-04T22:17:41Z
+tsmc stock,92,company,TSMC,"Show TSMC's revenue by node/customers, capex needs and impact on margins and supply.",Strong semiconductor company finance story.,gpt-5-mini,2026-12-04T22:17:41Z
+ibit stock,55,markets,IBIT,"Explain what IBIT is, its Bitcoin exposure, fees and NAV vs market price.",Ticker ambiguous but likely crypto trust — possible finance angle.,gpt-5-mini,2026-12-04T22:17:41Z
+ethereum price,80,markets,Ethereum,"Explain ETH price drivers: staking, issuance, DeFi demand and macro liquidity effects.",Crypto market topic with clear monetary drivers.,gpt-5-mini,2026-12-04T22:17:41Z
+josh jacobs career earnings,25,personal_finance,Josh Jacobs,"(Possible) Visualize Jacobs' NFL earnings, contracts and endorsement pay over time.",Money-related but primarily sports/celebrity content.,gpt-5-mini,2026-12-04T22:17:41Z
+headspace layoffs,86,company,Headspace,"Show Headspace's revenue model, subscription economics and why layoffs reduce burn.",Company layoff story with clear finance reasons.,gpt-5-mini,2026-12-04T22:17:41Z
+red ventures layoffs,86,company,Red Ventures,"Break down Red Ventures' business units, revenue trends and rationale for cuts.",Corporate restructuring fits channel well.,gpt-5-mini,2026-12-04T22:17:41Z
+sofi layoffs,86,company,SoFi,"Explain SoFi's lending vs banking revenue, credit trends and cost-cutting rationale.",Finance company layoffs are directly on-brand.,gpt-5-mini,2026-12-04T22:17:41Z
+scale ai layoffs,84,company,Scale AI,"Map Scale AI's revenue model, burn rate and why layoffs signal market recalibration.","Start-up layoffs tie to funding, revenue and runway.",gpt-5-mini,2026-12-04T22:17:41Z
+why did justin tucker get suspended,5,not_a_fit,,,"Sports disciplinary story, not a company/finance topic.",gpt-5-mini,2026-12-04T22:17:41Z
+why is the air quality bad today,5,not_a_fit,,,"Environmental/health question, no money story implied.",gpt-5-mini,2026-12-04T22:17:41Z
+why is john wayne's name being removed,12,not_a_fit,,,Cultural/renaming matter; limited budgetary or corporate finance angle.,gpt-5-mini,2026-12-04T22:17:41Z
+why is lisa bonet on oxygen,5,not_a_fit,,,"Celebrity health detail, no finance/story for channel.",gpt-5-mini,2026-12-04T22:17:41Z
+why does lisa bonet have oxygen,5,not_a_fit,,,Same personal/health focus without money angle.,gpt-5-mini,2026-12-04T22:17:41Z
+how much does it cost to rent a dumpster,25,personal_finance,,"Break down dumpster rental costs: itemized fees, company pricing, and regional variation.",Practical cost question — money-related but not core channel focus.,gpt-5-mini,2026-12-04T22:17:41Z
+max strus career earnings,20,personal_finance,Max Strus,(Possible) Visualize Strus' NBA earnings and contract history.,Sports salary focus; not core channel content.,gpt-5-mini,2026-12-04T22:17:41Z
+openai,95,company,OpenAI,"Explain OpenAI's business model, revenue streams, costs and valuation dynamics.",Major company with large finance/monetization story.,gpt-5-mini,2026-12-04T22:17:41Z
+openai earnings,95,company,OpenAI,"Walk through OpenAI's recent revenue indicators, monetization, and profitability outlook.",Earnings/financial performance is precisely on-brand.,gpt-5-mini,2026-12-04T22:17:41Z
+matt stafford career earnings,20,personal_finance,Matthew Stafford,"(Possible) Visualize Stafford's NFL salary, signing bonuses and total career cash.",Sports pay focus — marginal fit.,gpt-5-mini,2026-12-04T22:17:41Z
+twitch layoffs,86,company,Twitch (Amazon),"Show Twitch's revenue mix, streamer payouts, and how layoffs affect operating margins.",Platform layoffs tie to ad/sub economics; strong fit.,gpt-5-mini,2026-12-04T22:17:41Z
+archer layoffs,80,company,Archer Aviation,"Explain Archer's burn, production timeline and why layoffs change runway expectations.",Aerospace start-up finance story fits channel.,gpt-5-mini,2026-12-04T22:17:41Z
+warner brothers layoffs,87,company,Warner Bros.,"Break down Warner Bros.' content costs, streaming vs theatrical revenue, and cost cuts impact.",Major media company with clear finance implications.,gpt-5-mini,2026-12-04T22:17:41Z
+indeed layoffs,82,company,Indeed,Analyze Indeed's recruiter vs consumer revenue and why hiring downturn triggers layoffs.,Recruiting-platform layoffs have measurable revenue reasons.,gpt-5-mini,2026-12-04T22:17:41Z
+warner bros layoffs,87,company,Warner Bros.,"Break down Warner Bros.' content costs, streaming vs theatrical revenue, and cost cuts impact.",Duplicate phrasing — same strong finance angle.,gpt-5-mini,2026-12-04T22:17:41Z
+wb layoffs,87,company,Warner Bros.,"Explain Warner Bros. cost cutting, content spend and parent company implications.",Abbreviated query about Warner layoffs — clear finance story.,gpt-5-mini,2026-12-04T22:17:41Z
+warner layoffs,87,company,Warner Bros.,Map Warner's revenue streams and why layoffs align with strategic cost reductions.,Media-company layoffs are on-brand.,gpt-5-mini,2026-12-04T22:17:41Z
+cnn layoffs,86,company,CNN / Warner Bros. Discovery,Show how CNN layoffs affect news costs and parent company's overall finances.,Media layoffs intersect with corporate finance.,gpt-5-mini,2026-12-04T22:17:41Z
+t mobile layoffs,80,company,T-Mobile,"Explain T‑Mobile's cost structure, merger synergies and reasons for workforce reductions.",Telecom layoffs relate to capex and operating-cost strategy.,gpt-5-mini,2026-12-04T22:17:41Z
+upmc layoffs,75,company,UPMC,"Explain UPMC's revenue mix, payer pressures and why healthcare layoffs occur.",Healthcare employer finances explain staffing changes.,gpt-5-mini,2026-12-04T22:17:41Z
+scale layoffs,85,company,Scale AI,"Detail Scale AI's revenue model, funding runway and how layoffs change burn rate.",Layoff news ties directly to startup finance metrics.,gpt-5-mini,2026-12-04T22:17:41Z
+skydance,70,company,Skydance,"Explain Skydance's film/TV financing, debt profile and partnership deals affecting cash flow.",Entertainment company finances are explainable with numbers.,gpt-5-mini,2026-12-04T22:17:41Z
+scale ai,86,company,Scale AI,"Explain Scale AI's business model, clients, revenue growth and recent cost-cutting moves.",Direct company finance story with layoffs/funding context.,gpt-5-mini,2026-12-04T22:17:41Z
+is openai going bankrupt,80,company,OpenAI,"Assess OpenAI's cash needs, funding sources and bankruptcy likelihood using financial indicators.",Rumor-focused but directly about corporate solvency and finance.,gpt-5-mini,2026-12-04T22:17:41Z
+wendy bankrupt,40,company,Wendy's (ambiguous),Check Wendy's balance sheet and franchising structure to evaluate bankruptcy rumors.,Ambiguous query — possible company-finance debunk video.,gpt-5-mini,2026-12-04T22:17:41Z
+is nebraska bankrupt,70,government_finance,Nebraska state government,"Explain state budgets, Nebraska's revenues, and why states don't 'go bankrupt' like companies.",State fiscal health is a clear government finance topic.,gpt-5-mini,2026-12-04T22:17:41Z
+morally bankrupt meaning,5,not_a_fit,,,"Definition/ethical question, not a finance/video fit.",gpt-5-mini,2026-12-04T22:17:41Z

@@ -159,3 +159,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-02T21:35:03Z,2026-12-02 21:35,salesforce q3 earnings,90,5000
 2026-12-02T21:35:03Z,2026-12-02 21:35,snowflake earnings call,90,5000
 2026-12-02T21:35:03Z,2026-12-02 21:35,berkshire hathaway stock class a,90,4500
+2026-12-04T22:00:32Z,2026-12-04 22:00,openai,95,1300
+2026-12-04T22:00:32Z,2026-12-04 22:00,openai earnings,95,1250
+2026-12-04T22:00:32Z,2026-12-04 22:00,when does nvidia report earnings,90,700
+2026-12-04T22:00:32Z,2026-12-04 22:00,nvidia quarterly earnings,90,400
+2026-12-04T22:00:32Z,2026-12-04 22:00,warner brothers layoffs,87,400
