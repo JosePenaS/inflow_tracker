@@ -2363,3 +2363,58 @@ synopsys layoffs,80,company,Synopsys,"Explain Synopsys’ cost cuts, R&D tradeof
 up layoffs,60,company,,"If referring to a company (e.g., UPS/Union Pacific), analyze layoffs' financial drivers.","Layoffs imply corporate cost restructuring, but entity ambiguous.",gpt-5-mini,2026-12-06T22:06:59Z
 reddit layoffs,80,company,Reddit,"Detail Reddit’s revenue model, cash burn and rationale for workforce reductions.",Layoffs reflect company finances and strategy.,gpt-5-mini,2026-12-06T22:06:59Z
 goop bankrupt,75,company,Goop,"Examine Goop’s business model, revenue streams and bankruptcy likelihood or restructuring options.",Potential bankruptcy is a clear company finance story.,gpt-5-mini,2026-12-06T22:06:59Z
+why can't i download apps on my iphone,10,not_a_fit,,,"Technical troubleshooting, no company/financial story.",gpt-5-mini,2026-12-09T00:56:37Z
+why cant i download apps on my iphone,10,not_a_fit,,,Duplicate troubleshooting query; no money story.,gpt-5-mini,2026-12-09T00:56:37Z
+why is my app store not letting me download apps,10,not_a_fit,,,"App troubleshooting, not relevant to company finances.",gpt-5-mini,2026-12-09T00:56:37Z
+why is my app store not working,10,not_a_fit,,,"Technical issue, no corporate revenue/cost angle.",gpt-5-mini,2026-12-09T00:56:37Z
+why can i not download apps on my iphone,10,not_a_fit,,,"Help request, not a finance/company topic.",gpt-5-mini,2026-12-09T00:56:37Z
+why is my phone not letting me download apps,10,not_a_fit,,,"Device troubleshooting, no money narrative.",gpt-5-mini,2026-12-09T00:56:37Z
+why cant i download any apps,10,not_a_fit,,,"General tech support query, not finance-related.",gpt-5-mini,2026-12-09T00:56:37Z
+how many hearts does an octopus have,5,not_a_fit,,,"Biology trivia, no financial angle.",gpt-5-mini,2026-12-09T00:56:37Z
+how long does adderall stay in your system,5,not_a_fit,,,"Medical/drug question, not a money story.",gpt-5-mini,2026-12-09T00:56:37Z
+how late does amazon deliver,45,industry,Amazon,"Break down Amazon's delivery windows, fulfillment costs and economics of late deliveries.",Logistics can be tied to Amazon operations and costs.,gpt-5-mini,2026-12-09T00:56:37Z
+cloudflare stock,85,company,Cloudflare,"Sankey of Cloudflare's revenue mix, margin drivers and recent market performance.",Clear company/market interest in Cloudflare's finances.,gpt-5-mini,2026-12-09T00:56:37Z
+cloudflare,80,company,Cloudflare,"Explain Cloudflare's business lines, revenue sources and profitability visually.",Company topic with clear money story.,gpt-5-mini,2026-12-09T00:56:37Z
+airops layoffs,60,company,Airops,"Visualize layoff scale, cost savings and runway implications for Airops.",Layoffs imply a financial story but company details unclear.,gpt-5-mini,2026-12-09T00:56:37Z
+why did sean murray consider leaving ncis and what did he share about his 500th episode milestone,10,not_a_fit,,,Entertainment/personality story without a monetary focus.,gpt-5-mini,2026-12-09T00:56:37Z
+how many miles does the average person walk in a lifetime,5,not_a_fit,,,"General trivia, no finance or company angle.",gpt-5-mini,2026-12-09T00:56:37Z
+lulu stock,85,company,Lululemon (LULU),"Show Lululemon's revenue breakdown, margins and growth drivers with Sankey diagrams.",Direct market/company financial interest.,gpt-5-mini,2026-12-09T00:56:37Z
+snps stock,80,company,Synopsys (SNPS),"Explain Synopsys's product mix, customer segments and profitability visually.",Ticker search shows market/company finance interest.,gpt-5-mini,2026-12-09T00:56:37Z
+lululemon stock,85,company,Lululemon (LULU),"Visualize Lululemon's revenue streams, stores vs e‑commerce and margin trends.",Strong company/market finance relevance.,gpt-5-mini,2026-12-09T00:56:37Z
+avav stock,75,company,AeroVironment (AVAV),"Break down AeroVironment's revenue by product, contracts and margin pressures.",Company/ticker focus with earnings implications.,gpt-5-mini,2026-12-09T00:56:37Z
+gamestop stock,90,company,GameStop (GME),"Map GameStop's revenue transition, cash position and market cap movements.",High market interest and clear corporate finance story.,gpt-5-mini,2026-12-09T00:56:37Z
+gamestop earnings report,90,company,GameStop (GME),"Analyze GameStop's earnings: revenue sources, costs, and profit drivers with Sankeys.",Earnings reporting is directly finance-focused.,gpt-5-mini,2026-12-09T00:56:37Z
+earnings before interest taxes depreciation and amortization,95,company,,Explain EBITDA with a Sankey showing what EBITDA includes/excludes and why it matters.,Core corporate finance concept ideal for explainer video.,gpt-5-mini,2026-12-09T00:56:37Z
+petco earnings call,80,company,Petco,"Summarize Petco's earnings call: sales mix, e‑commerce vs stores, margin outlook.",Earnings calls yield clear financial narratives.,gpt-5-mini,2026-12-09T00:56:37Z
+aerovironment earnings,75,company,AeroVironment (AVAV),Visualize AeroVironment's revenue by product and government contract exposure.,Company earnings have clear monetary angles.,gpt-5-mini,2026-12-09T00:56:37Z
+what time is gme earnings,85,company,GameStop (GME),Schedule context plus what to watch financially in GameStop's earnings release.,Timing query with clear finance implications.,gpt-5-mini,2026-12-09T00:56:37Z
+gme q3 earnings date,85,company,GameStop (GME),"Preview GME Q3: revenue trends, inventory and cash flow expectations.",Earnings date interest tied to financial analysis.,gpt-5-mini,2026-12-09T00:56:37Z
+gme earnings call,88,company,GameStop (GME),Highlight key financial metrics and management commentary to listen for on GME call.,Earnings call is a direct company finance story.,gpt-5-mini,2026-12-09T00:56:37Z
+gamestop earnings call,88,company,GameStop (GME),Walk through GameStop's earnings-call cues and underlying P&L shifts visually.,Directly relevant to channel's focus on company finances.,gpt-5-mini,2026-12-09T00:56:37Z
+synopsys earnings call,80,company,Synopsys (SNPS),"Explain Synopsys's revenue drivers, licensing vs services mix and margin outlook.",Earnings calls reveal financial storylines.,gpt-5-mini,2026-12-09T00:56:37Z
+synopsys stock,80,company,Synopsys (SNPS),Break down Synopsys's business segments and how they feed revenue and profit.,Company/ticker search signals finance interest.,gpt-5-mini,2026-12-09T00:56:37Z
+synopsys earnings,80,company,Synopsys (SNPS),"Visual recap of Synopsys's latest earnings: revenue, margins, and guidance impact.",Earnings are core company finance content.,gpt-5-mini,2026-12-09T00:56:37Z
+lululemon earnings report,85,company,Lululemon (LULU),"Dissect Lululemon's earnings: product, geography and margin trends with diagrams.",Earnings report aligns with channel's format.,gpt-5-mini,2026-12-09T00:56:37Z
+avav earnings,75,company,AeroVironment (AVAV),"Summarize AVAV's earnings: defense contracts, backlog and profitability drivers.",Earnings-focused company story.,gpt-5-mini,2026-12-09T00:56:37Z
+snps earnings,80,company,Synopsys (SNPS),Visualize Synopsys's earnings results and segment contribution to revenue.,Straightforward earnings coverage fit.,gpt-5-mini,2026-12-09T00:56:37Z
+lululemon earnings,85,company,Lululemon (LULU),"Explain Lululemon's revenue growth, margins and store vs digital dynamics.",Earnings topic matches channel strengths.,gpt-5-mini,2026-12-09T00:56:37Z
+gme stock earnings,88,company,GameStop (GME),"Connect GME stock moves to latest earnings, cash position and inventory changes.",Stock+earnings has clear money story.,gpt-5-mini,2026-12-09T00:56:37Z
+gamestop earnings,90,company,GameStop (GME),"Breakdown of GameStop's earnings: sales mix, costs, and profitability trends.",Direct financial analysis opportunity.,gpt-5-mini,2026-12-09T00:56:37Z
+lulu earnings,85,company,Lululemon (LULU),Highlight Lululemon's earnings drivers and margin evolution visually.,Earnings coverage fits channel format.,gpt-5-mini,2026-12-09T00:56:37Z
+spotify layoffs,85,company,Spotify,"Explain Spotify's layoffs: cost cuts, margin impact and strategic shift in spending.",Layoffs create clear company financial story.,gpt-5-mini,2026-12-09T00:56:37Z
+zoom layoffs 2026,85,company,Zoom Video Communications,"Analyze Zoom's 2026 layoffs: cash runway, expense cuts and revenue outlook.",Layoffs imply financial restructuring story.,gpt-5-mini,2026-12-09T00:56:37Z
+zoom layoffs,85,company,Zoom Video Communications,Visualize how Zoom's layoffs change cost structure and profitability timeline.,Company workforce changes affect finances.,gpt-5-mini,2026-12-09T00:56:37Z
+why is troy aikman leaving monday night football?,10,not_a_fit,,,Sports/celebrity news without corporate financial angle.,gpt-5-mini,2026-12-09T00:56:37Z
+gme earnings time,85,company,GameStop (GME),When to expect GME earnings plus key financial metrics to monitor.,Timing question tied to earnings analysis.,gpt-5-mini,2026-12-09T00:56:37Z
+lululemon earnings call,85,company,Lululemon (LULU),Preview Lululemon's earnings call: what questions reveal margin and growth outlook.,Earnings call aligns with channel content.,gpt-5-mini,2026-12-09T00:56:37Z
+snps earnings date,80,company,Synopsys (SNPS),Announce Synopsys earnings date and preview key financial metrics to watch.,Earnings-date search implies financial interest.,gpt-5-mini,2026-12-09T00:56:37Z
+when does avgo report earnings,85,company,Broadcom (AVGO),Timing plus what to watch in Broadcom's report: semiconductor revenue and margins.,Large tech chipmaker earnings matter to markets.,gpt-5-mini,2026-12-09T00:56:37Z
+broadcom earnings,85,company,Broadcom,"Break down Broadcom's revenue mix, chips vs software and margin drivers visually.",Major company with clear finance story.,gpt-5-mini,2026-12-09T00:56:37Z
+retirement earnings test changes 2027,90,government_finance,United States (Social Security),Explain 2027 retirement earnings test changes and their effect on retirees' income.,Policy change impacts personal/government finances.,gpt-5-mini,2026-12-09T00:56:37Z
+procore layoffs,80,company,Procore,"Analyze Procore layoffs: cash savings, runway and implications for product investment.",Layoffs indicate corporate financial shifts.,gpt-5-mini,2026-12-09T00:56:37Z
+procore layoffs today,80,company,Procore,"Immediate layoff details: costs saved, severance and impact on profitability.",Timely layoff news ties to company finances.,gpt-5-mini,2026-12-09T00:56:37Z
+betterup layoffs,80,company,BetterUp,"Explain BetterUp's layoffs: burn reduction, business model viability and runway.",Layoffs create a clear financial narrative.,gpt-5-mini,2026-12-09T00:56:37Z
+procore layoffs 2026,80,company,Procore,Contextualize Procore's 2026 layoffs within revenue and cash trends.,Year-specific layoffs invite financial context.,gpt-5-mini,2026-12-09T00:56:37Z
+lululemon layoffs,75,company,Lululemon (LULU),Break down any Lululemon layoffs: cost impact and strategic priorities.,Workforce cuts affect company finances.,gpt-5-mini,2026-12-09T00:56:37Z
+powerschool layoffs,75,company,PowerSchool,Detail PowerSchool layoffs' effect on operating costs and product delivery.,Layoffs suggest company financial adjustments.,gpt-5-mini,2026-12-09T00:56:37Z
+pubg bankrupt,55,company,PUBG / Krafton,Investigate bankruptcy rumors: who would be affected and financial implications.,Bankruptcy search could be finance-relevant but details unclear.,gpt-5-mini,2026-12-09T00:56:37Z
