@@ -2418,3 +2418,66 @@ procore layoffs 2026,80,company,Procore,Contextualize Procore's 2026 layoffs wit
 lululemon layoffs,75,company,Lululemon (LULU),Break down any Lululemon layoffs: cost impact and strategic priorities.,Workforce cuts affect company finances.,gpt-5-mini,2026-12-09T00:56:37Z
 powerschool layoffs,75,company,PowerSchool,Detail PowerSchool layoffs' effect on operating costs and product delivery.,Layoffs suggest company financial adjustments.,gpt-5-mini,2026-12-09T00:56:37Z
 pubg bankrupt,55,company,PUBG / Krafton,Investigate bankruptcy rumors: who would be affected and financial implications.,Bankruptcy search could be finance-relevant but details unclear.,gpt-5-mini,2026-12-09T00:56:37Z
+why is the government shutting down,95,government_finance,US federal government,"Explain the US budget impasse, which agencies pause, and the fiscal impact on services and payments.",Clear budget/finance story with measurable spending and impacts.,gpt-5-mini,2026-12-10T14:49:34Z
+why does raising the interest rate help inflation,90,economy,Central banks / Federal Reserve,"Show how higher policy rates raise borrowing costs, reduce demand, and cool inflation numerically.",Core monetary mechanism with clear economic numbers to illustrate.,gpt-5-mini,2026-12-10T14:49:34Z
+why christmas.com,10,not_a_fit,,,"Domain curiosity, not a money/company/government story.",gpt-5-mini,2026-12-10T14:49:34Z
+why is hanukkah celebrated,10,not_a_fit,,,Religious/historical topic without financial focus.,gpt-5-mini,2026-12-10T14:49:34Z
+how many children does nick cannon have,5,not_a_fit,,,"Celebrity personal detail, not a finance/story fit.",gpt-5-mini,2026-12-10T14:49:34Z
+how many baby mamas does nick cannon have,5,not_a_fit,,,Tabloid subject; no company/financial angle.,gpt-5-mini,2026-12-10T14:49:34Z
+how does white elephant work,10,not_a_fit,,,"Party game rules, not a finance/company topic.",gpt-5-mini,2026-12-10T14:49:34Z
+cpi report,85,economy,US CPI / inflation data,"Break down CPI components, what's driving inflation, and consumer cost impacts.",Monthly data with direct economic and money implications.,gpt-5-mini,2026-12-10T14:49:34Z
+adobe earnings,85,company,Adobe,"Break Adobe's revenue mix (Creative, Document, Experience), margins, and growth drivers.",Company earnings give clear revenue/cost/profit story.,gpt-5-mini,2026-12-10T14:49:34Z
+adbe earnings,85,company,Adobe,"Break Adobe's revenue mix (Creative, Document, Experience), margins, and growth drivers.",Ticker variant for same Adobe earnings story.,gpt-5-mini,2026-12-10T14:49:34Z
+why does coffee make you poop,5,not_a_fit,,,Biology/health question without financial angle.,gpt-5-mini,2026-12-10T14:49:34Z
+why do dogs eat grass,5,not_a_fit,,,"Animal behavior topic, not financial.",gpt-5-mini,2026-12-10T14:49:34Z
+why are gas prices going down,78,markets,US gasoline / oil markets,"Show crude price, refinery margins, taxes, and demand shifts explaining pump declines.",Market/commodity story with direct price drivers to quantify.,gpt-5-mini,2026-12-10T14:49:34Z
+why not both in spanish,10,not_a_fit,,,"Language translation, no money/company angle.",gpt-5-mini,2026-12-10T14:49:34Z
+why in spanish,10,not_a_fit,,,"Translation query, not relevant to channel.",gpt-5-mini,2026-12-10T14:49:34Z
+why christmas,10,not_a_fit,,,Religious/cultural question without financial focus.,gpt-5-mini,2026-12-10T14:49:34Z
+how does pig latin work,10,not_a_fit,,,"Language/game topic, not a finance story.",gpt-5-mini,2026-12-10T14:49:34Z
+how many sides does a snowflake have,10,not_a_fit,,,"Science trivia, not financial.",gpt-5-mini,2026-12-10T14:49:34Z
+how long does a root canal take,10,not_a_fit,,,"Medical timing question, not a company/finance story.",gpt-5-mini,2026-12-10T14:49:34Z
+how long does implantation bleeding last,10,not_a_fit,,,"Medical/health question, not a finance topic.",gpt-5-mini,2026-12-10T14:49:34Z
+what is the filibuster and how does it work,80,government_finance,US Senate,Explain the filibuster mechanics and how it affects passing budgets and fiscal policy.,Procedure directly influences budget legislation and fiscal outcomes.,gpt-5-mini,2026-12-10T14:49:34Z
+how long does an mri take,10,not_a_fit,,,"Medical procedure timing, not a money story.",gpt-5-mini,2026-12-10T14:49:34Z
+how many siblings does derek hough have,5,not_a_fit,,,"Celebrity family detail, no finance angle.",gpt-5-mini,2026-12-10T14:49:34Z
+how many sisters does derek hough have,5,not_a_fit,,,"Celebrity/family trivia, not relevant to channel.",gpt-5-mini,2026-12-10T14:49:34Z
+ibm stock,80,company,IBM,"Outline IBM's business mix (Cloud, Consulting, legacy), revenue trends, and valuation drivers.",Company/stock queries fit revenue/cost/profit breakdown videos.,gpt-5-mini,2026-12-10T14:49:34Z
+ibm stock price,75,markets,IBM,"Contextualize current IBM price with earnings, revenue growth, and valuation multiples.",Market-price focus can be tied to company financials.,gpt-5-mini,2026-12-10T14:49:34Z
+ecolab layoffs,85,company,Ecolab,"Quantify layoffs' cost savings, severance, and expected margin impacts for Ecolab.",Layoffs are a clear company cost/strategy story.,gpt-5-mini,2026-12-10T14:49:34Z
+spotify layoffs 2026,88,company,Spotify,"Tally Spotify's layoffs, cost reductions versus revenue trends and runway implications.",Layoffs plus business model metrics produce a strong money story.,gpt-5-mini,2026-12-10T14:49:34Z
+why is tyreek hill suspended,45,personal_finance,Tyreek Hill,Estimate salary/game checks and endorsement impact from Tyreek Hill's suspension.,Sports suspension can be reframed as lost earnings; needs confirming facts.,gpt-5-mini,2026-12-10T14:49:34Z
+why was tyreek hill suspended,45,personal_finance,Tyreek Hill,Estimate salary/game checks and endorsement impact from Tyreek Hill's suspension.,Same suspension-money angle possible but primarily sports news.,gpt-5-mini,2026-12-10T14:49:34Z
+why did tyreek hill get suspended,45,personal_finance,Tyreek Hill,Estimate salary/game checks and endorsement impact from Tyreek Hill's suspension.,Same as above: financial impact angle possible but not core channel topic.,gpt-5-mini,2026-12-10T14:49:34Z
+why no nba games today,10,not_a_fit,,,Schedule question; not a finance/company story.,gpt-5-mini,2026-12-10T14:49:34Z
+why are there no nba games today,10,not_a_fit,,,"Same schedule query, no money angle.",gpt-5-mini,2026-12-10T14:49:34Z
+why is there no nba games today,10,not_a_fit,,,"Same schedule query, not relevant to channel.",gpt-5-mini,2026-12-10T14:49:34Z
+why do opossums glow under uv light,10,not_a_fit,,,"Biology/chemistry curiosity, not financial.",gpt-5-mini,2026-12-10T14:49:34Z
+how does raising interest rates help inflation,90,economy,Central banks / Federal Reserve,"Show the transmission from rate hikes to reduced spending, investment, and inflation numerically.",Direct macroeconomic explanation with measurable channels.,gpt-5-mini,2026-12-10T14:49:34Z
+how does raising interest rates fight inflation,90,economy,Central banks / Federal Reserve,"Show the transmission from rate hikes to reduced spending, investment, and inflation numerically.",Same central bank monetary-policy explanation fits channel well.,gpt-5-mini,2026-12-10T14:49:34Z
+how many kids does tyreek hill have,10,not_a_fit,Tyreek Hill,,"Personal/family detail, not a company or budget story.",gpt-5-mini,2026-12-10T14:49:34Z
+how does raising interest rates lower inflation,90,economy,Central banks / Federal Reserve,"Show the transmission from rate hikes to reduced spending, investment, and inflation numerically.",Monetary policy explanation with clear economic numbers.,gpt-5-mini,2026-12-10T14:49:34Z
+lawmaker stock purchase ban bill,85,government_finance,US Congress / lawmakers,"Explain the proposed ban, market trading implications, and transparency impacts with examples.",Policy affects governance and market behavior—clear finance story.,gpt-5-mini,2026-12-10T14:49:34Z
+adbe stock,80,company,Adobe,"Contextualize Adobe's stock on revenue, margins, and recurring subscription model.",Ticker-centric interest leads to company-financial breakdown.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo,80,company,Broadcom,"Explain Broadcom's product mix, revenue drivers, and recent valuation dynamics.",Ticker inquiry fits company/earnings analysis.,gpt-5-mini,2026-12-10T14:49:34Z
+rivn stock,78,company,Rivian,"Break down Rivian's deliveries, revenue, cash burn, and path to profitability.",EV maker finances provide clear revenue/cost story.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo stock price,75,markets,Broadcom,"Relate Broadcom's current price to earnings, guidance, and semiconductor market trends.",Price queries can be turned into earnings/market explanations.,gpt-5-mini,2026-12-10T14:49:34Z
+broadcom stock price,75,markets,Broadcom,"Relate Broadcom's current price to earnings, guidance, and semiconductor market trends.",Same market/valuation angle as above.,gpt-5-mini,2026-12-10T14:49:34Z
+ciena earnings,80,company,Ciena,"Break down Ciena's revenue by segment, backlog, and margin trajectory.",Earnings provide a clear company financial story.,gpt-5-mini,2026-12-10T14:49:34Z
+jim furyk career earnings,45,personal_finance,Jim Furyk,Tally Furyk's career prize money and compare to PGA peers.,Sports earnings are a money story but outside core focus.,gpt-5-mini,2026-12-10T14:49:34Z
+tyreek hill career earnings,45,personal_finance,Tyreek Hill,"Summarize Tyreek Hill's NFL salary, bonuses, endorsements, and career earnings.",Player-earnings breakdown fits a money angle but is niche for channel.,gpt-5-mini,2026-12-10T14:49:34Z
+micron earnings expectations guidance,88,company,Micron Technology,"Explain memory-chip cyclicality, revenue/guidance expectations, and profit sensitivity.",Earnings guidance for cyclical semiconductor firm is highly relevant.,gpt-5-mini,2026-12-10T14:49:34Z
+broadcom earnings call,85,company,Broadcom,"Summarize Broadcom's earnings, software acquisitions, and guidance impacts on margins.",Earnings call yields concrete revenue/cost/profit content.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo earnings call,85,company,Broadcom,"Summarize Broadcom's earnings, software acquisitions, and guidance impacts on margins.",Ticker-specific earnings call is a direct financial story.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo earnings live,85,company,Broadcom,"Summarize Broadcom's earnings, software acquisitions, and guidance impacts on margins.",Live earnings coverage maps to revenue/cost/profit analysis.,gpt-5-mini,2026-12-10T14:49:34Z
+adobe earnings call,85,company,Adobe,"Highlight Adobe's quarter: revenue mix, margin trends, and subscription metrics.",Earnings call directly informs company financial breakdowns.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo earnings time,70,company,Broadcom,Preview Broadcom's expected results and what metrics to watch on earnings day.,Event-timing query can be turned into preparatory earnings explainer.,gpt-5-mini,2026-12-10T14:49:34Z
+broadcom stock earnings,75,company,Broadcom,Show how Broadcom's earnings historically move the stock and why.,Earnings impact on stock is a solid finance story.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo stock earnings,75,company,Broadcom,Show how Broadcom's earnings historically move the stock and why.,Same earnings-to-stock reaction angle.,gpt-5-mini,2026-12-10T14:49:34Z
+avgo earnings report,80,company,Broadcom,"Walk through Broadcom's reported numbers, segment results, and guidance implications.",Earnings report offers measurable company financials to analyze.,gpt-5-mini,2026-12-10T14:49:34Z
+broadcom earnings report,80,company,Broadcom,"Walk through Broadcom's reported numbers, segment results, and guidance implications.",Direct company earnings analysis fits the channel.,gpt-5-mini,2026-12-10T14:49:34Z
+speea layoffs,70,industry,SPEEA / aerospace workforce,"Explain who SPEEA represents, layoff scale, and impacts on aerospace firms and budgets.",Union layoffs signal industry and company cost shifts worth quantifying.,gpt-5-mini,2026-12-10T14:49:34Z
+medium layoffs,85,company,Medium,"Quantify Medium's layoffs, cost savings, and what it implies about its business model.",Tech/media layoffs lead to clear revenue/cost/profit narrative.,gpt-5-mini,2026-12-10T14:49:34Z
+spotify stock,90,company,Spotify,"Where Spotify actually makes (and loses) money — subscriptions, ads, podcasts and impact on the stock.",Clear company financial story tied to stock and revenue mix.,gpt-5-mini,2026-12-10T14:49:46Z
+is burger king going bankrupt,65,company,Burger King / Restaurant Brands International,"Is Burger King really insolvent? Explain franchise economics, parent RBI finances and debt exposure.",Rumor-driven query fits a franchise/company financial explainer.,gpt-5-mini,2026-12-10T14:49:46Z
+turning point usa bankrupt,35,company,Turning Point USA,"Map Turning Point USA's funding and spending: donors, PACs, cash burn — could it fold?",Nonprofit funding story possible but niche and politically focused.,gpt-5-mini,2026-12-10T14:49:46Z

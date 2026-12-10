@@ -179,3 +179,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-09T00:42:48Z,2026-12-09 00:42,gamestop stock,90,5000
 2026-12-09T00:42:48Z,2026-12-09 00:42,who reports earnings today,90,5000
 2026-12-09T00:42:48Z,2026-12-09 00:42,gamestop earnings,90,850
+2026-12-10T14:30:11Z,2026-12-10 14:30,why is the government shutting down,95,1500
+2026-12-10T14:30:11Z,2026-12-10 14:30,nvidia earnings report,90,5000
+2026-12-10T14:30:11Z,2026-12-10 14:30,how does raising interest rates help inflation,90,2550
+2026-12-10T14:30:11Z,2026-12-10 14:30,why does raising the interest rate help inflation,90,1200
+2026-12-10T14:30:11Z,2026-12-10 14:30,adobe stock,90,550
