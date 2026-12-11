@@ -184,3 +184,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-10T14:30:11Z,2026-12-10 14:30,how does raising interest rates help inflation,90,2550
 2026-12-10T14:30:11Z,2026-12-10 14:30,why does raising the interest rate help inflation,90,1200
 2026-12-10T14:30:11Z,2026-12-10 14:30,adobe stock,90,550
+2026-12-11T15:08:10Z,2026-12-11 15:08,nvda earnings call,90,5000
+2026-12-11T15:08:10Z,2026-12-11 15:08,why is the market down today,90,1000
+2026-12-11T15:08:10Z,2026-12-11 15:08,why is stock market down today,90,800
+2026-12-11T15:08:10Z,2026-12-11 15:08,why is the stock market down today,90,800
+2026-12-11T15:08:10Z,2026-12-11 15:08,why are markets down today,90,600

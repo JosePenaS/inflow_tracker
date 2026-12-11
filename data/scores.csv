@@ -2481,3 +2481,55 @@ medium layoffs,85,company,Medium,"Quantify Medium's layoffs, cost savings, and w
 spotify stock,90,company,Spotify,"Where Spotify actually makes (and loses) money — subscriptions, ads, podcasts and impact on the stock.",Clear company financial story tied to stock and revenue mix.,gpt-5-mini,2026-12-10T14:49:46Z
 is burger king going bankrupt,65,company,Burger King / Restaurant Brands International,"Is Burger King really insolvent? Explain franchise economics, parent RBI finances and debt exposure.",Rumor-driven query fits a franchise/company financial explainer.,gpt-5-mini,2026-12-10T14:49:46Z
 turning point usa bankrupt,35,company,Turning Point USA,"Map Turning Point USA's funding and spending: donors, PACs, cash burn — could it fold?",Nonprofit funding story possible but niche and politically focused.,gpt-5-mini,2026-12-10T14:49:46Z
+why is oil down today,85,markets,Crude oil / Energy,"Explain the immediate drivers of today's oil price drop: supply, demand, inventories, and OPEC moves.",Clear commodity/market story with economic and company impacts.,gpt-5-mini,2026-12-11T15:25:28Z
+why is oil down so much today,88,markets,Crude oil / Energy,"Break down the big one-day drop: geopolitics, inventory prints, demand shocks, and producer responses.",Stronger market-move framing — great for a numbers-driven Sankey analysis.,gpt-5-mini,2026-12-11T15:25:28Z
+why google stock is down today,88,company,Alphabet (Google),Show which Alphabet businesses are driving the selloff and impact on revenue mix and profit.,Direct company-stock story tied to revenue and profit drivers.,gpt-5-mini,2026-12-11T15:25:28Z
+how late does mcdonald's serve breakfast,15,not_a_fit,McDonald's,,"Operational consumer question, not a finance/company money story.",gpt-5-mini,2026-12-11T15:25:28Z
+how many senators does each state have,5,not_a_fit,,,Civics question without financial context.,gpt-5-mini,2026-12-11T15:25:28Z
+how long does food poisoning last,5,not_a_fit,,,"Medical question, no corporate or government finance angle.",gpt-5-mini,2026-12-11T15:25:28Z
+dow,75,markets,Dow Jones Industrial Average,"Summarize today's Dow move, biggest contributors and sector revenue/earnings implications.",Broad market index search — fits market-movement explainers.,gpt-5-mini,2026-12-11T15:25:28Z
+ko stock,75,company,Coca‑Cola (KO),"Explain Coca‑Cola's revenue mix, pricing power, and how that affects stock moves.",Company stock search lends itself to revenue/cost breakdowns.,gpt-5-mini,2026-12-11T15:25:28Z
+apld stock,60,company,Applied Digital (APLD),"Quick profile of Applied Digital's business model, revenue streams, and balance-sheet risks.",Company-level story; feasible if news or volatility exists.,gpt-5-mini,2026-12-11T15:25:28Z
+wayfair layoffs,72,company,Wayfair,"Analyze how Wayfair's layoffs affect cash burn, operating margins, and restructuring costs.",Layoffs have direct cost and cash-flow implications.,gpt-5-mini,2026-12-11T15:25:28Z
+why is google stock down today,88,company,Alphabet (Google),Show which Alphabet businesses are driving the selloff and impact on revenue mix and profit.,Direct company-stock story tied to revenue and profit drivers.,gpt-5-mini,2026-12-11T15:25:28Z
+why viewers return to cable,65,industry,Cable / Pay TV industry,"Explain revenue shifts causing some viewers to return: bundles, streaming costs, sports rights.",Media-industry revenue story explaining subscription trends.,gpt-5-mini,2026-12-11T15:25:28Z
+why did punch the monkey die,5,not_a_fit,,,Not a finance or company-focused topic.,gpt-5-mini,2026-12-11T15:25:28Z
+punch the monkey why did he die,5,not_a_fit,,,Not a finance or company-focused topic.,gpt-5-mini,2026-12-11T15:25:28Z
+why did punch die,5,not_a_fit,,,Unrelated to corporate/government finance.,gpt-5-mini,2026-12-11T15:25:28Z
+how long does a colonoscopy take,5,not_a_fit,,,"Medical procedure question, not financial.",gpt-5-mini,2026-12-11T15:25:28Z
+how many sides does a hexagon have,1,not_a_fit,,,Basic geometry — no money angle.,gpt-5-mini,2026-12-11T15:25:28Z
+how long does wisdom teeth removal take,5,not_a_fit,,,Medical question without corporate finance relevance.,gpt-5-mini,2026-12-11T15:25:28Z
+xom stock,88,company,Exxon Mobil (XOM),Break down Exxon’s upstream vs downstream margins and cash-return policies.,Classic company/industry money story for an energy Sankey diagram.,gpt-5-mini,2026-12-11T15:25:28Z
+pfg stock,62,company,Principal Financial Group (PFG),"Explain Principal's revenue mix: asset management, retirement services, and fee income.",Insurer/asset manager has explainable revenue streams.,gpt-5-mini,2026-12-11T15:25:28Z
+pfe stock,82,company,Pfizer (PFE),Show Pfizer's product revenue breakdown and recent drivers of stock moves.,Pharma company with clear product revenue story.,gpt-5-mini,2026-12-11T15:25:28Z
+rh earnings,72,company,RH (Restoration Hardware),"Analyze RH's sales, membership program, and margin drivers from the earnings release.",Earnings provide numbers for Sankey-style revenue/cost analysis.,gpt-5-mini,2026-12-11T15:25:28Z
+oracle financing before earnings,60,company,Oracle (ORCL),Discuss why Oracle might raise financing pre-earnings and balance-sheet implications.,"Financing actions affect cash, buybacks, and investor expectations.",gpt-5-mini,2026-12-11T15:25:28Z
+dwyane wade career earnings,20,not_a_fit,Dwyane Wade,,Celebrity earnings — outside channel's corporate/government focus.,gpt-5-mini,2026-12-11T15:25:28Z
+costco earnings report,86,company,Costco,"Break down Costco's sales, membership income, and margin trends from the report.",Strong company story with exploitable financial details.,gpt-5-mini,2026-12-11T15:25:28Z
+costco earnings,86,company,Costco,"Break down Costco's sales, membership income, and margin trends from the report.",Strong company story with exploitable financial details.,gpt-5-mini,2026-12-11T15:25:28Z
+why was netanyahu removed from office,10,not_a_fit,Israel / Israeli government,,Political event without an explicit government finance focus.,gpt-5-mini,2026-12-11T15:25:28Z
+how many kids does mark zuckerberg have,5,not_a_fit,Mark Zuckerberg,,"Personal/family detail, not a financial topic.",gpt-5-mini,2026-12-11T15:25:28Z
+how long does game awards last,5,not_a_fit,,,"Event runtime question, no money story.",gpt-5-mini,2026-12-11T15:25:28Z
+how long does the game awards last,5,not_a_fit,,,"Duplicate event-duration query, not financial.",gpt-5-mini,2026-12-11T15:25:28Z
+pl stock,65,company,Planet Labs (PL),Explain how Planet Labs monetizes satellite imagery and recurring revenue trends.,Company revenue model suitable for Sankey explanation.,gpt-5-mini,2026-12-11T15:25:28Z
+costco earnings us sales growth,88,company,Costco,Analyze Costco's U.S. same-store sales growth and membership revenue contribution.,Directly financial metric with clear company implications.,gpt-5-mini,2026-12-11T15:25:28Z
+mark sanchez career earnings,15,not_a_fit,Mark Sanchez,,Athlete earnings — outside the channel's core focus.,gpt-5-mini,2026-12-11T15:25:28Z
+melvin gordon career earnings,15,not_a_fit,Melvin Gordon,,Athlete earnings — not aligned with channel themes.,gpt-5-mini,2026-12-11T15:25:28Z
+planet labs earnings,72,company,Planet Labs (PL),"Break down Planet Labs' revenue sources, margins, and customer concentration from earnings.",Earnings provide numbers to explain business economics.,gpt-5-mini,2026-12-11T15:25:28Z
+rh stock,72,company,RH (Restoration Hardware),"Profile RH's revenue mix, membership impact, and profitability trends tied to stock moves.",Stock search fits company financial breakdown format.,gpt-5-mini,2026-12-11T15:25:28Z
+costco earnings call,82,company,Costco,Summarize key management takeaways from Costco's earnings call and financial implications.,Call commentary often reveals near-term financial priorities.,gpt-5-mini,2026-12-11T15:25:28Z
+ed davis career earnings,10,not_a_fit,Ed Davis,,Individual earnings query without corporate finance relevance.,gpt-5-mini,2026-12-11T15:25:28Z
+rh earnings call,72,company,RH (Restoration Hardware),"Highlight RH management commentary on margins, inventory, and membership strategy.",Earnings call details map to revenue/cost storytelling.,gpt-5-mini,2026-12-11T15:25:28Z
+costco stock earnings,86,company,Costco,"Explain how Costco's earnings affected its stock via revenue, margins, and membership trends.",Direct link between earnings and stock — strong fit.,gpt-5-mini,2026-12-11T15:25:28Z
+rh earnings report,72,company,RH (Restoration Hardware),"Analyze RH's reported sales, margin drivers, and cash-flow implications.",Earnings report gives concrete financial numbers to explain.,gpt-5-mini,2026-12-11T15:25:28Z
+pl earnings,68,company,Planet Labs (PL),Break down Planet Labs' latest earnings: subscription revenue vs other sales.,Earnings-oriented company story fits channel style.,gpt-5-mini,2026-12-11T15:25:28Z
+orcl earnings,78,company,Oracle (ORCL),Explain Oracle's cloud vs license revenue and how earnings impact cash/returns.,Large tech company with clear revenue segmentation.,gpt-5-mini,2026-12-11T15:25:28Z
+kroger overseas layoffs penalty,55,company,Kroger,Examine potential penalties and severance costs from Kroger's overseas layoffs and margin impact.,Legal/layoff costs affect corporate finances; topical if true.,gpt-5-mini,2026-12-11T15:25:28Z
+superhuman layoffs,60,company,Superhuman,"Assess how layoffs change Superhuman's burn rate, runway, and unit economics.",Startup layoffs tie directly to financing and runway.,gpt-5-mini,2026-12-11T15:25:28Z
+wells fargo news layoffs,76,company,Wells Fargo,"Analyze Wells Fargo's cost-cutting: headcount, savings, and effect on profitability.",Bank layoffs meaningfully alter operating costs and guidance.,gpt-5-mini,2026-12-11T15:25:28Z
+wells fargo layoffs 2026,74,company,Wells Fargo,Contextualize 2026 layoffs within Wells Fargo's strategy and financial targets.,Year-specific layoffs imply strategy and cost implications.,gpt-5-mini,2026-12-11T15:25:28Z
+flock safety layoffs,60,company,Flock Safety,"Discuss how layoffs affect Flock Safety's burn, product roadmap, and revenue outlook.",Startup/company layoffs are a finance story about runway and costs.,gpt-5-mini,2026-12-11T15:25:28Z
+harley davidson bankrupt,50,company,Harley‑Davidson,Investigate bankruptcy rumors by reviewing Harley‑Davidson's cash position and demand trends.,Speculative but can be used to debunk with financials.,gpt-5-mini,2026-12-11T15:25:28Z
+will amazon go bankrupt,78,company,Amazon (AMZN),"Walk through Amazon's cash flow, AWS economics, and why bankruptcy is unlikely.",High-interest speculative finance question — good for analysis.,gpt-5-mini,2026-12-11T15:25:28Z
+is amazon going bankrupt,78,company,Amazon (AMZN),"Walk through Amazon's cash flow, AWS economics, and why bankruptcy is unlikely.",Duplicate speculative query; still a strong finance story.,gpt-5-mini,2026-12-11T15:25:28Z
+is character ai bankrupt,45,company,Character.ai,"Examine Character.ai's funding history, burn rate, and likelihood of insolvency.",Startup solvency question can be treated as a funding/runway story.,gpt-5-mini,2026-12-11T15:25:28Z
