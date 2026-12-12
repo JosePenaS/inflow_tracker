@@ -189,3 +189,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-11T15:08:10Z,2026-12-11 15:08,why is stock market down today,90,800
 2026-12-11T15:08:10Z,2026-12-11 15:08,why is the stock market down today,90,800
 2026-12-11T15:08:10Z,2026-12-11 15:08,why are markets down today,90,600
+2026-12-12T14:49:18Z,2026-12-12 14:49,charter communications layoffs,85,5000
+2026-12-12T14:49:18Z,2026-12-12 14:49,wells fargo layoffs,85,5000
+2026-12-12T14:49:18Z,2026-12-12 14:49,mu earnings date,82,5000
+2026-12-12T14:49:18Z,2026-12-12 14:49,oracle layoffs,80,5000
+2026-12-12T14:49:18Z,2026-12-12 14:49,walmart layoffs,80,500
