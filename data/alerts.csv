@@ -234,3 +234,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-19T18:26:38Z,2026-12-19 18:26,2026 stock market projections s&p,80,5000
 2026-12-19T18:26:38Z,2026-12-19 18:26,oracle layoffs,80,5000
 2026-12-19T18:26:38Z,2026-12-19 18:26,chevron layoffs,78,5000
+2026-12-19T22:10:06Z,2026-12-19 22:10,googl stock,90,300
+2026-12-19T22:10:06Z,2026-12-19 22:10,arch manning nil earnings,85,5000
+2026-12-19T22:10:06Z,2026-12-19 22:10,verizon layoffs 2026,85,5000
+2026-12-19T22:10:06Z,2026-12-19 22:10,lamelo ball career earnings,80,5000
+2026-12-19T22:10:06Z,2026-12-19 22:10,verizon layoffs,80,5000
