@@ -244,3 +244,7 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-20T18:22:55Z,2026-12-20 18:22,micron earnings,80,5000
 2026-12-20T18:22:55Z,2026-12-20 18:22,rare stock market events history,80,1050
 2026-12-20T18:22:55Z,2026-12-20 18:22,fidelity layoffs,80,500
+2026-12-20T22:24:34Z,2026-12-20 22:24,buffett advice falling stock market,80,5000
+2026-12-20T22:24:34Z,2026-12-20 22:24,oracle layoffs 2026,80,5000
+2026-12-20T22:24:34Z,2026-12-20 22:24,russell wilson career earnings,80,5000
+2026-12-20T22:24:34Z,2026-12-20 22:24,mason rudolph career earnings,72,5000
