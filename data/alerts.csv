@@ -268,3 +268,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-24T00:23:34Z,2026-12-24 00:23,is the stock market open on christmas eve,80,550
 2026-12-24T00:23:34Z,2026-12-24 00:23,is stock market open christmas eve,80,500
 2026-12-24T00:23:34Z,2026-12-24 00:23,geno smith career earnings,75,5000
+2026-12-24T19:59:31Z,2026-12-24 19:59,block layoffs,86,650
+2026-12-24T19:59:31Z,2026-12-24 19:59,centene layoffs,85,5000
+2026-12-24T19:59:31Z,2026-12-24 19:59,is stock market open today,85,800
+2026-12-24T19:59:31Z,2026-12-24 19:59,charter layoffs,84,5000
+2026-12-24T19:59:31Z,2026-12-24 19:59,salesforce layoffs,80,5000
