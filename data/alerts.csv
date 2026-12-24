@@ -263,3 +263,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-23T19:58:51Z,2026-12-23 19:58,amazon layoffs,85,300
 2026-12-23T19:58:51Z,2026-12-23 19:58,pltr earnings date,82,5000
 2026-12-23T19:58:51Z,2026-12-23 19:58,gopro stock,81,450
+2026-12-24T00:23:34Z,2026-12-24 00:23,nvidia next earnings date,95,5000
+2026-12-24T00:23:34Z,2026-12-24 00:23,intuit layoffs,80,5000
+2026-12-24T00:23:34Z,2026-12-24 00:23,is the stock market open on christmas eve,80,550
+2026-12-24T00:23:34Z,2026-12-24 00:23,is stock market open christmas eve,80,500
+2026-12-24T00:23:34Z,2026-12-24 00:23,geno smith career earnings,75,5000
