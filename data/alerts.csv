@@ -278,3 +278,8 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-25T00:15:46Z,2026-12-25 00:15,what time does stock market close on christmas eve,80,1150
 2026-12-25T00:15:46Z,2026-12-25 00:15,what time does the stock market close on christmas eve,80,1000
 2026-12-25T00:15:46Z,2026-12-25 00:15,when does the stock market close on christmas eve,80,750
+2026-12-25T19:50:39Z,2026-12-25 19:50,nvda earnings date,88,5000
+2026-12-25T19:50:39Z,2026-12-25 19:50,dwight howard career earnings,85,5000
+2026-12-25T19:50:39Z,2026-12-25 19:50,is jetblue going bankrupt,75,5000
+2026-12-25T19:50:39Z,2026-12-25 19:50,gta 6 earnings,70,5000
+2026-12-25T19:50:39Z,2026-12-25 19:50,irobot bankrupt,70,5000
