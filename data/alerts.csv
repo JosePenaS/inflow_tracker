@@ -288,3 +288,5 @@ alerted_at_utc,run_id,query,fit_score,max_growth
 2026-12-26T00:00:10Z,2026-12-26 00:00,alphabet stock price,84,5000
 2026-12-26T00:00:10Z,2026-12-26 00:00,drew brees career earnings,80,5000
 2026-12-26T00:00:10Z,2026-12-26 00:00,optum layoffs,78,5000
+2026-12-26T18:52:23Z,2026-12-26 18:52,pepsico layoffs,85,5000
+2026-12-26T18:52:23Z,2026-12-26 18:52,hcsc layoffs,75,5000
